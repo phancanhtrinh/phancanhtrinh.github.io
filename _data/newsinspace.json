@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:43:57Z",
+  "generated_at": "2026-11-29T19:04:54Z",
   "window_days": 14,
   "count": 140,
   "topic_counts": {
@@ -9,7 +9,7 @@
     "life-science": 76
   },
   "attention": {
-    "generated_at": "2026-11-28T18:43:54Z",
+    "generated_at": "2026-11-29T19:04:51Z",
     "window_days": 15,
     "momentum_days": 7,
     "altmetric_enabled": false,
@@ -41,7 +41,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 59.8
+        "attention_score": 59.6
       },
       {
         "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
@@ -64,13 +64,13 @@
         "summary_kind": "abstract",
         "bluesky_mentions": 0,
         "bluesky_engagement": 0,
-        "media_mentions": 7,
+        "media_mentions": 6,
         "altmetric_score": 0,
         "x_mentions": 0,
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 59.8
+        "attention_score": 51.6
       },
       {
         "title": "Heterogeneity co-evolves with architecture to determine colon cancer outcome",
@@ -99,7 +99,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 33.8
+        "attention_score": 33.6
       },
       {
         "title": "TransA-MERFISH reveals divergent post-retinal direction-selective circuits",
@@ -128,7 +128,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 32.8
+        "attention_score": 32.6
       },
       {
         "title": "Conservation of the tumour microenvironment across organs and species",
@@ -157,7 +157,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 32.8
+        "attention_score": 32.6
       },
       {
         "title": "Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST",
@@ -186,7 +186,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 30.8
+        "attention_score": 30.6
       },
       {
         "title": "Mitochondrial profiling links tumor genotype to metabolic and immune vulnerabilities in liver cancer",
@@ -215,7 +215,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 27.9
+        "attention_score": 27.8
       },
       {
         "title": "RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates",
@@ -244,7 +244,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 24.9
+        "attention_score": 24.8
       },
       {
         "title": "Structural basis of RNA-guided DNA integration by type I CAST systems",
@@ -273,7 +273,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 22.8
+        "attention_score": 22.6
       },
       {
         "title": "Context-dependent response of endothelial cells to PIK3CA mutation",
@@ -302,28 +302,11 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 19.8
+        "attention_score": 19.6
       }
     ]
   },
   "papers": [
-    {
-      "title": "A Spatiotemporal Embryonic Atlas of Bombyx mori Integrating Single-Nucleus RNA Sequencing and Spatial Transcriptomics",
-      "authors": "Dou, Y., Li, T., Zhang, Y., Shen, Z., Liu, C., Ran, M., Li, S., Chen, J., Chen, K., Huang, Q., Shi, Y., Wu, S., Li, L., Tang, Y., Chen, L., Li, S., Shen, L., Qin, Y., Chen, G., Wang, C., Lv, Q., Meng, X., Wei, J., Long, M., Bao, J., Li, C., Zhou, Z., Chen, J., Li, X., Xiong, B., Li, T., Pan, G.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-11-28",
-      "url": "https://doi.org/10.64898/2026.11.20.768035",
-      "doi": "10.64898/2026.11.20.768035",
-      "abstract": "The silkworm, Bombyx mori, is an important lepidopteran model and economically valuable insect. However, the cellular composition and dynamic spatiotemporal features of its embryonic development remain to be systematically characterized. Here, we integrated single-nucleus RNA sequencing (snRNA-seq) with spatial transcriptomics to construct an embryonic atlas of B. mori at 1, 3, 5, 7, and 9 days po",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: A Spatiotemporal Embryonic Atlas of Bombyx mori Integrating Single-Nucleus RNA Sequencing and Spatial Transcriptomics.",
-        "The silkworm, Bombyx mori, is an important lepidopteran model and economically valuable insect.",
-        "However, the cellular composition and dynamic spatiotemporal features of its embryonic development remain to be systematically characterized."
-      ],
-      "summary_kind": "abstract"
-    },
     {
       "title": "COMPASS: In silico reconstruction of single-cell-resolved spatial atlases via cross-omics distillation and coordinate refinement",
       "authors": "Wang, X., Fang, W., Wang, Y., Guan, X., Li, N., Bai, Y., Liang, L., Peng, H., He, H., Liu, W., Dong, Q.",
@@ -372,6 +355,23 @@
         "Focus: NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics.",
         "Spatially resolved transcriptomics enables the mapping of gene expression within tissue architecture, transforming our understanding of cellular organization and function.",
         "However, its interpretation critically depends on accurate cell type annotation."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "A Spatiotemporal Embryonic Atlas of Bombyx mori Integrating Single-Nucleus RNA Sequencing and Spatial Transcriptomics",
+      "authors": "Dou, Y., Li, T., Zhang, Y., Shen, Z., Liu, C., Ran, M., Li, S., Chen, J., Chen, K., Huang, Q., Shi, Y., Wu, S., Li, L., Tang, Y., Chen, L., Li, S., Shen, L., Qin, Y., Chen, G., Wang, C., Lv, Q., Meng, X., Wei, J., Long, M., Bao, J., Li, C., Zhou, Z., Chen, J., Li, X., Xiong, B., Li, T., Pan, G.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.64898/2026.11.20.768035",
+      "doi": "10.64898/2026.11.20.768035",
+      "abstract": "The silkworm, Bombyx mori, is an important lepidopteran model and economically valuable insect. However, the cellular composition and dynamic spatiotemporal features of its embryonic development remain to be systematically characterized. Here, we integrated single-nucleus RNA sequencing (snRNA-seq) with spatial transcriptomics to construct an embryonic atlas of B. mori at 1, 3, 5, 7, and 9 days po",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: A Spatiotemporal Embryonic Atlas of Bombyx mori Integrating Single-Nucleus RNA Sequencing and Spatial Transcriptomics.",
+        "The silkworm, Bombyx mori, is an important lepidopteran model and economically valuable insect.",
+        "However, the cellular composition and dynamic spatiotemporal features of its embryonic development remain to be systematically characterized."
       ],
       "summary_kind": "abstract"
     },
@@ -563,6 +563,23 @@
       "summary_kind": "abstract"
     },
     {
+      "title": "A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)",
+      "authors": "Mallannagari, S., Ngwudike, S., Mahmoud, J., Garcia, Y. L., Carreon, V., Rathod, R. K., Aguirre, S., Arenkiel, B., McGinnis, J.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.64898/2026.11.20.768241",
+      "doi": "10.64898/2026.11.20.768241",
+      "abstract": "As advancing molecular technologies begin to offer exquisite control over cellular processes, the bottleneck becomes our ability to deliver those tools into the specific cell types we want. The paradigm of identifying cell-type-specific enhancer sequences and testing their ability to drive cell-type-specific expression of transgenes has been tried with relatively impressive success in mouse models",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks).",
+        "As advancing molecular technologies begin to offer exquisite control over cellular processes, the bottleneck becomes our ability to deliver those tools into the specific cell types we want.",
+        "The paradigm of identifying cell-type-specific enhancer sequences and testing their ability to drive cell-type-specific expression of transgenes has been tried with relatively impressive success in mouse models."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
       "title": "THREAD: a Bayesian nonparametric framework for resolving polygenic risk into multicellular programs",
       "authors": "Lou, J., Li, T., Chen, X., Zhou, R., Wang, H., Zhang, Y. D.",
       "journal": "bioRxiv (preprint)",
@@ -648,23 +665,6 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "CD6 facilitates canonical type I interferon signaling in T cells",
-      "authors": "Cardani-Boulton, A., Boulton, A. M., Zhou, R., Scheraga, R. G., Gaudette, B. T., Lin, F., Wang, Y., Bergmann, C. C.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-11-28",
-      "url": "https://doi.org/10.64898/2026.11.24.768990",
-      "doi": "10.64898/2026.11.24.768990",
-      "abstract": "The T cell scavenger receptor CD6 is a widely recognized positive and negative modulator of T cell receptor signaling. Although CD6 is therapeutically targeted the mechanisms underlying its versatile functions and clinical efficacy remain unclear. Herein we investigated CD6 mediated suppression of T cell activation during murine coronavirus infection. Single-cell RNA sequencing revealed impaired u",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: CD6 facilitates canonical type I interferon signaling in T cells.",
-        "The T cell scavenger receptor CD6 is a widely recognized positive and negative modulator of T cell receptor signaling.",
-        "Although CD6 is therapeutically targeted the mechanisms underlying its versatile functions and clinical efficacy remain unclear."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
       "title": "Multimodal profiling resolves the functional and spatial organization of colorectal cancer liver metastases",
       "authors": "Picard, M., Guille, A., Denicolai, E., Belfil, N., Finetti, P., Germier, C., Lumet, G., de Rauglaudre, B., Dougy, E., Bertucci, F., Birnbaum, D. J., Mamessier, E.",
       "journal": "bioRxiv (preprint)",
@@ -729,6 +729,23 @@
         "Focus: A cross-species single-cell spatial atlas of kidney allografts.",
         "Kidney allografts with the same Banff diagnosis differ in their immune microenvironments and functional recovery after treatment, yet the tissue features distinguishing recovery from non-recovery remain unclear.",
         "We constructed SPECTRA (Spatial Etiology and Coordination of Transplant Rejection in Allografts), which comprises spatial multi-omic data from 1,011,984 cells in 83 human allograft biopsie."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis",
+      "authors": "Jiang, Z., Wang, T., Hu, T., Dai, L., Reichenbach, S., Bonel, H., Maerz, T., Taylor, W. R., Zhang, Q.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-11-27",
+      "url": "https://doi.org/10.64898/2026.11.25.767888",
+      "doi": "10.64898/2026.11.25.767888",
+      "abstract": "Objective: This study presents ChondroMap, a spatially resolved framework for quantifying articulating cartilage- and bone-based contact interactions, demonstrated across various knee osteoarthritis (OA) severities. Design: Through probing the interactions between segmented high-resolution, spatially resolved cartilage/bone MRI scans and articulating kinematics from biplanar video-radiography (BVR",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis.",
+        "Objective: This study presents ChondroMap, a spatially resolved framework for quantifying articulating cartilage- and bone-based contact interactions, demonstrated across various knee osteoarthritis (OA) severities.",
+        "Design: Through probing the interactions between segmented high-resolution, spatially resolved cartilage/bone MRI scans and articulating kinematics from biplanar video-radiography (BVR."
       ],
       "summary_kind": "abstract"
     },
@@ -801,23 +818,6 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis",
-      "authors": "Jiang, Z., Wang, T., Hu, T., Dai, L., Reichenbach, S., Bonel, H., Maerz, T., Taylor, W. R., Zhang, Q.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-11-27",
-      "url": "https://doi.org/10.64898/2026.11.25.767888",
-      "doi": "10.64898/2026.11.25.767888",
-      "abstract": "Objective: This study presents ChondroMap, a spatially resolved framework for quantifying articulating cartilage- and bone-based contact interactions, demonstrated across various knee osteoarthritis (OA) severities. Design: Through probing the interactions between segmented high-resolution, spatially resolved cartilage/bone MRI scans and articulating kinematics from biplanar video-radiography (BVR",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis.",
-        "Objective: This study presents ChondroMap, a spatially resolved framework for quantifying articulating cartilage- and bone-based contact interactions, demonstrated across various knee osteoarthritis (OA) severities.",
-        "Design: Through probing the interactions between segmented high-resolution, spatially resolved cartilage/bone MRI scans and articulating kinematics from biplanar video-radiography (BVR."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
       "title": "Caspase Activity Affects Cell Cycle and Chromosome Integrity after Genome Editing in Human Hematopoietic Stem and Progenitor Cells",
       "authors": "Bice, Z., Sokupa, S., Maglasang, J. G., Baskin-Doerfler, R., Pitre, A., Hincher, M., Mayberry, K. D., Doerfler, P. A.",
       "journal": "bioRxiv (preprint)",
@@ -831,23 +831,6 @@
         "Focus: Caspase Activity Affects Cell Cycle and Chromosome Integrity after Genome Editing in Human Hematopoietic Stem and Progenitor Cells.",
         "Therapeutic genome editing introduces DNA double-strand breaks into hematopoietic stem and progenitor cells (HSPCs), making chromosome integrity an important consideration for edited cell function.",
         "We investigated how caspase activity influences cellular responses to genome editing in primary human HSPCs."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9",
-      "authors": "Hera, M. R., Navid, W. A. A., Udoy, F. A., Rahman, A., Rahman, A.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-11-27",
-      "url": "https://doi.org/10.1101/869115",
-      "doi": "10.1101/869115",
-      "abstract": "Designing specific guide RNAs for CRISPR/Cas9 typically relies on reference genomes, which limits the applicability in non-model organisms and fails to account for individual-specific genomic variations. To address this, we present a reference-free method for single-guide RNA (sgRNA) design that operates directly on raw sequencing reads, implemented in a tool called kRISP-meR. Instead of relying o",
-      "source": "preprint",
-      "topic": "synthetic",
-      "summary_bullets": [
-        "Focus: kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9.",
-        "Designing specific guide RNAs for CRISPR/Cas9 typically relies on reference genomes, which limits the applicability in non-model organisms and fails to account for individual-specific genomic variations.",
-        "To address this, we present a reference-free method for single-guide RNA (sgRNA) design that operates directly on raw sequencing reads, implemented in a tool called kRISP-meR."
       ],
       "summary_kind": "abstract"
     },
@@ -869,7 +852,24 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Life-saving cancer drug pumped out by a plant. ",
+      "title": "kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9",
+      "authors": "Hera, M. R., Navid, W. A. A., Udoy, F. A., Rahman, A., Rahman, A.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-11-27",
+      "url": "https://doi.org/10.1101/869115",
+      "doi": "10.1101/869115",
+      "abstract": "Designing specific guide RNAs for CRISPR/Cas9 typically relies on reference genomes, which limits the applicability in non-model organisms and fails to account for individual-specific genomic variations. To address this, we present a reference-free method for single-guide RNA (sgRNA) design that operates directly on raw sequencing reads, implemented in a tool called kRISP-meR. Instead of relying o",
+      "source": "preprint",
+      "topic": "synthetic",
+      "summary_bullets": [
+        "Focus: kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9.",
+        "Designing specific guide RNAs for CRISPR/Cas9 typically relies on reference genomes, which limits the applicability in non-model organisms and fails to account for individual-specific genomic variations.",
+        "To address this, we present a reference-free method for single-guide RNA (sgRNA) design that operates directly on raw sequencing reads, implemented in a tool called kRISP-meR."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Life-saving cancer drug pumped out by a plant",
       "authors": "",
       "journal": "Nature",
       "date": "2026-11-27",
@@ -887,7 +887,7 @@
       "summary_kind": "headline"
     },
     {
-      "title": "Audio long read: The world's most precious brain samples - and what they teach us about being human. ",
+      "title": "Audio long read: The world's most precious brain samples - and what they teach us about being human",
       "authors": "Fieldhouse R, Thompson B.",
       "journal": "Nature",
       "date": "2026-11-27",
@@ -905,7 +905,7 @@
       "summary_kind": "headline"
     },
     {
-      "title": "Brain area's mysterious role in speech decoded at last. ",
+      "title": "Brain area's mysterious role in speech decoded at last",
       "authors": "",
       "journal": "Nature",
       "date": "2026-11-27",
@@ -939,40 +939,6 @@
         "Focus: AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer.",
         "The invasive tumor border in triple-negative breast cancer (TNBC) is currently poorly understood.",
         "We integrated digital pathology and spatial multi-omics to define border ecosystems in TNBC."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "DERM-Array: An Open-Source Platform for Spatially Resolved Tumor Immunology",
-      "authors": "Meyer, M., Hall, S., Furiya, K., Dixit, R., Mattam, A., McBane, J., Ruff, R., Sarcot, S., Price, J. P., Carbone, C. B.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-11-26",
-      "url": "https://doi.org/10.64898/2026.11.25.769288",
-      "doi": "10.64898/2026.11.25.769288",
-      "abstract": "Tumor arrays allow researchers to study dozens of tumors within a single mouse to investigate how local microenvironments influence tumor growth. Here we describe dermal engraftment of regional microtumors-array (DERM-Array), an open-source method that uses laser implantation to generate tumor arrays in the skin of a mouse ear. With DERM-Array, we demonstrate longitudinal in vivo imaging across mu",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: DERM-Array: An Open-Source Platform for Spatially Resolved Tumor Immunology.",
-        "Tumor arrays allow researchers to study dozens of tumors within a single mouse to investigate how local microenvironments influence tumor growth.",
-        "Here we describe dermal engraftment of regional microtumors-array (DERM-Array), an open-source method that uses laser implantation to generate tumor arrays in the skin of a mouse ear."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Discovery of novel drug combinations for oral squamous cell carcinoma through integrated analysis of single-cell RNA-sequencing datasets",
-      "authors": "Grandits, A. M., Wagner, R., Stoiber, S., Berghoff, A. S., Forsthuber, A., Heller, G., Kenner, L., Preusser, M., Fuereder, T., Wieser, R.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-11-26",
-      "url": "https://doi.org/10.64898/2026.11.24.768808",
-      "doi": "10.64898/2026.11.24.768808",
-      "abstract": "Oral squamous cell carcinoma (OSCC) is associated with high morbidity and mortality, yet treatment options remain limited and resistance driven by intratumoral heterogeneity (ITH) is frequent. To characterize ITH and identify strategies to overcome it, we integrated twelve public single-cell RNA-sequencing datasets into an unprecedentedly large dataset and combined it with spatial transcriptomics.",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: Discovery of novel drug combinations for oral squamous cell carcinoma through integrated analysis of single-cell RNA-sequencing datasets.",
-        "Oral squamous cell carcinoma (OSCC) is associated with high morbidity and mortality, yet treatment options remain limited and resistance driven by intratumoral heterogeneity (ITH) is frequent.",
-        "To characterize ITH and identify strategies to overcome it, we integrated twelve public single-cell RNA-sequencing datasets into an unprecedentedly large dataset and combined it with spatial transcriptomics."
       ],
       "summary_kind": "abstract"
     },
@@ -1011,6 +977,57 @@
       "summary_kind": "abstract"
     },
     {
+      "title": "DERM-Array: An Open-Source Platform for Spatially Resolved Tumor Immunology",
+      "authors": "Meyer, M., Hall, S., Furiya, K., Dixit, R., Mattam, A., McBane, J., Ruff, R., Sarcot, S., Price, J. P., Carbone, C. B.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-11-26",
+      "url": "https://doi.org/10.64898/2026.11.25.769288",
+      "doi": "10.64898/2026.11.25.769288",
+      "abstract": "Tumor arrays allow researchers to study dozens of tumors within a single mouse to investigate how local microenvironments influence tumor growth. Here we describe dermal engraftment of regional microtumors-array (DERM-Array), an open-source method that uses laser implantation to generate tumor arrays in the skin of a mouse ear. With DERM-Array, we demonstrate longitudinal in vivo imaging across mu",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: DERM-Array: An Open-Source Platform for Spatially Resolved Tumor Immunology.",
+        "Tumor arrays allow researchers to study dozens of tumors within a single mouse to investigate how local microenvironments influence tumor growth.",
+        "Here we describe dermal engraftment of regional microtumors-array (DERM-Array), an open-source method that uses laser implantation to generate tumor arrays in the skin of a mouse ear."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Discovery of novel drug combinations for oral squamous cell carcinoma through integrated analysis of single-cell RNA-sequencing datasets",
+      "authors": "Grandits, A. M., Wagner, R., Stoiber, S., Berghoff, A. S., Forsthuber, A., Heller, G., Kenner, L., Preusser, M., Fuereder, T., Wieser, R.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-11-26",
+      "url": "https://doi.org/10.64898/2026.11.24.768808",
+      "doi": "10.64898/2026.11.24.768808",
+      "abstract": "Oral squamous cell carcinoma (OSCC) is associated with high morbidity and mortality, yet treatment options remain limited and resistance driven by intratumoral heterogeneity (ITH) is frequent. To characterize ITH and identify strategies to overcome it, we integrated twelve public single-cell RNA-sequencing datasets into an unprecedentedly large dataset and combined it with spatial transcriptomics.",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: Discovery of novel drug combinations for oral squamous cell carcinoma through integrated analysis of single-cell RNA-sequencing datasets.",
+        "Oral squamous cell carcinoma (OSCC) is associated with high morbidity and mortality, yet treatment options remain limited and resistance driven by intratumoral heterogeneity (ITH) is frequent.",
+        "To characterize ITH and identify strategies to overcome it, we integrated twelve public single-cell RNA-sequencing datasets into an unprecedentedly large dataset and combined it with spatial transcriptomics."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "A one-pot workflow for spatial proteomicsaided by ShapeX",
+      "authors": "Daucke, R., Nielsen, M. W., Jacobsen, J. B., Tkach, V. V., Hammouda, N. M., Lund, E. L., Areskeviciute, A., Kristensen, B. W., Petrosius, V., Schoof, E. M.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-11-26",
+      "url": "https://doi.org/10.64898/2026.11.24.768900",
+      "doi": "10.64898/2026.11.24.768900",
+      "abstract": "The rapid growth in instrumental sensitivity has enabled deep proteomic profiling of small tissue regions, increasing the availability and interest in spatial proteomics. However, sample preparation remains a practical bottleneck, as any additional clean-up and transfer steps increase losses of already limited material. Here, we developed a onepot workflow in which laser-microdissected tissue is c",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: A one-pot workflow for spatial proteomicsaided by ShapeX.",
+        "The rapid growth in instrumental sensitivity has enabled deep proteomic profiling of small tissue regions, increasing the availability and interest in spatial proteomics.",
+        "However, sample preparation remains a practical bottleneck, as any additional clean-up and transfer steps increase losses of already limited material."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
       "title": "scRefine: hierarchical and contrastive learning for biologically faithful single-cell atlas integration and annotation",
       "authors": "Hauns, S., Khyriem, C., Singh, A., Elkenawi, Y., Mohammad, R., Sharma, A., Khan, I., Soares, N., Cisse, B., Ali, F., Tayoun, A. A., Uddin, M., Backofen, R., Alkhnbashi, O. S.",
       "journal": "bioRxiv (preprint)",
@@ -1041,23 +1058,6 @@
         "Focus: Cell-type label errors inflate neighborhood effects and can reverse niche claims in spatial transcriptomics.",
         "Niche analyses ask how a cell's neighbors shape its expression beyond its type.",
         "The type comes from a label, and labels are imperfect."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "A one-pot workflow for spatial proteomicsaided by ShapeX",
-      "authors": "Daucke, R., Nielsen, M. W., Jacobsen, J. B., Tkach, V. V., Hammouda, N. M., Lund, E. L., Areskeviciute, A., Kristensen, B. W., Petrosius, V., Schoof, E. M.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-11-26",
-      "url": "https://doi.org/10.64898/2026.11.24.768900",
-      "doi": "10.64898/2026.11.24.768900",
-      "abstract": "The rapid growth in instrumental sensitivity has enabled deep proteomic profiling of small tissue regions, increasing the availability and interest in spatial proteomics. However, sample preparation remains a practical bottleneck, as any additional clean-up and transfer steps increase losses of already limited material. Here, we developed a onepot workflow in which laser-microdissected tissue is c",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: A one-pot workflow for spatial proteomicsaided by ShapeX.",
-        "The rapid growth in instrumental sensitivity has enabled deep proteomic profiling of small tissue regions, increasing the availability and interest in spatial proteomics.",
-        "However, sample preparation remains a practical bottleneck, as any additional clean-up and transfer steps increase losses of already limited material."
       ],
       "summary_kind": "abstract"
     },
@@ -1580,7 +1580,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Daily briefing: A powerful HIV vaccine is finally within reach. ",
+      "title": "Daily briefing: A powerful HIV vaccine is finally within reach",
       "authors": "Graham F.",
       "journal": "Nature",
       "date": "2026-11-25",
@@ -2350,26 +2350,6 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Balancing redox-mediated cytotoxicity and catalysis in natural product biosynthesis",
-      "authors": "Boesger HA, Fang E, Wang R, Harte RJ, Koroleva A, Tunckanat T, Momin AN, Elliott SJ, Metsä-Ketelä M, Newmister SA, Sherman DH.",
-      "journal": "Science (New York, N.Y.)",
-      "date": "2026-11-19",
-      "url": "https://doi.org/10.1126/science.aee2641",
-      "doi": "10.1126/science.aee2641",
-      "abstract": "Redox-mediated chemistry is central to both the biosynthesis and cytotoxicity of many natural products, yet how microbes balance these processes remains poorly understood. Here, we uncover a conserved mechanism that coordinates three redox-mediated processes in secondary metabolite biosynthesis: self-protection, prevention of substrate degradation, and late-stage biosynthesis. Using the antitumor ",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "science",
-      "topic": "focus",
-      "flagship": true,
-      "summary_bullets": [
-        "Focus: Balancing redox-mediated cytotoxicity and catalysis in natural product biosynthesis.",
-        "Redox-mediated chemistry is central to both the biosynthesis and cytotoxicity of many natural products, yet how microbes balance these processes remains poorly understood.",
-        "Here, we uncover a conserved mechanism that coordinates three redox-mediated processes in secondary metabolite biosynthesis: self-protection, prevention of substrate degradation, and late-stage biosynthesis."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
       "title": "CD19 CAR T cell therapy alters disease-associated immune signatures in multiple sclerosis",
       "authors": "Fischbach F, Pfeffer LK, Engler JB, Neziraj T, Richter J, Sattarnezhad N, Berve K, Lecourt AC, Schlicht F, Konen FF, Sonner JK, Saary P, Willing A, Reinhardt S, Meurs N, Vieira V, Badbaran A, Berger C, Borie D, Seibel J, Fiehler J, Daumer M, Skripuletz T, Kuhle J, Ayuk F, Heesen C, Kröger N, Fehse B, Lanz TV, Pröbstel AK, Friese MA.",
       "journal": "Cell",
@@ -2404,6 +2384,142 @@
       "flagship": true,
       "summary_bullets": [
         "What do various cancers have in common?."
+      ],
+      "summary_kind": "headline"
+    },
+    {
+      "title": "Balancing redox-mediated cytotoxicity and catalysis in natural product biosynthesis",
+      "authors": "Boesger HA, Fang E, Wang R, Harte RJ, Koroleva A, Tunckanat T, Momin AN, Elliott SJ, Metsä-Ketelä M, Newmister SA, Sherman DH.",
+      "journal": "Science (New York, N.Y.)",
+      "date": "2026-11-19",
+      "url": "https://doi.org/10.1126/science.aee2641",
+      "doi": "10.1126/science.aee2641",
+      "abstract": "Redox-mediated chemistry is central to both the biosynthesis and cytotoxicity of many natural products, yet how microbes balance these processes remains poorly understood. Here, we uncover a conserved mechanism that coordinates three redox-mediated processes in secondary metabolite biosynthesis: self-protection, prevention of substrate degradation, and late-stage biosynthesis. Using the antitumor ",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "science",
+      "topic": "focus",
+      "flagship": true,
+      "summary_bullets": [
+        "Focus: Balancing redox-mediated cytotoxicity and catalysis in natural product biosynthesis.",
+        "Redox-mediated chemistry is central to both the biosynthesis and cytotoxicity of many natural products, yet how microbes balance these processes remains poorly understood.",
+        "Here, we uncover a conserved mechanism that coordinates three redox-mediated processes in secondary metabolite biosynthesis: self-protection, prevention of substrate degradation, and late-stage biosynthesis."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Genome writing reveals SVA retrotransposon consequences in X-linked dystonia-parkinsonism",
+      "authors": "Zhang W, Zhao Y, Prakash P, Appleby H, Barriball K, Capponi S, Jiang Q, Wudzinska AM, Westerdahl JR, Maza AM, Mangiameli K, Vaine CA, Ellis G, Rahman N, Markovic S, Mishkit O, Limberg KC, Maurano MT, Wadghiri YZ, Kim SY, Wheeler VC, Timmers HTM, Bragg DC, Liddelow SA, Brosh R, Boeke JD.",
+      "journal": "Cell",
+      "date": "2026-11-19",
+      "url": "https://doi.org/10.1016/j.cell.2026.07.057",
+      "doi": "10.1016/j.cell.2026.07.057",
+      "abstract": "Human retrotransposon insertions are often associated with diseases. Regarding neurodegenerative X-linked dystonia-parkinsonism (XDP), a human-specific SINE-VNTR-Alu (SVA) subfamily F retrotransposon was inserted in intron 32 of the TAF1 gene. Here, we genomically rewrote a portion of the mouse Taf1 allele with the corresponding 78-kb XDP patient-derived TAF1 allele. In mouse embryonic stem cells ",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "cell",
+      "topic": "life-science",
+      "flagship": true,
+      "summary_bullets": [
+        "Focus: Genome writing reveals SVA retrotransposon consequences in X-linked dystonia-parkinsonism.",
+        "Human retrotransposon insertions are often associated with diseases.",
+        "Regarding neurodegenerative X-linked dystonia-parkinsonism (XDP), a human-specific SINE-VNTR-Alu (SVA) subfamily F retrotransposon was inserted in intron 32 of the TAF1 gene."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Myelin pathology is a key feature of X-linked dystonia-parkinsonism",
+      "authors": "Prakash P, Limberg KC, Zhang W, Zhao Y, Laborc KF, O'Keeffe A, Appleby H, Vilnaigre BC, O'Dea MR, Fernandez-Cerado C, Legarda GPA, Sy M, Muñoz EL, Ang MAC, Diesta CCE, Han J, Norenberg E, Penney EB, Bragg DC, Mar AC, Brosh R, Boeke JD, Liddelow SA.",
+      "journal": "Cell",
+      "date": "2026-11-19",
+      "url": "https://doi.org/10.1016/j.cell.2026.10.046",
+      "doi": "10.1016/j.cell.2026.10.046",
+      "abstract": "X-linked dystonia-parkinsonism (XDP) is an adult-onset movement disorder predominantly affecting males of Filipino descent. It is caused by the insertion of a SINE-variable number of tandem repeat (VNTR)-Alu subfamily F (SVA_F) retrotransposon in the TATA-box binding protein-associated factor 1 (TAF1) gene. A barrier to XDP research has been the lack of animal models. Here, we introduce a conditio",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "cell",
+      "topic": "life-science",
+      "flagship": true,
+      "summary_bullets": [
+        "Focus: Myelin pathology is a key feature of X-linked dystonia-parkinsonism.",
+        "X-linked dystonia-parkinsonism (XDP) is an adult-onset movement disorder predominantly affecting males of Filipino descent.",
+        "It is caused by the insertion of a SINE-variable number of tandem repeat (VNTR)-Alu subfamily F (SVA_F) retrotransposon in the TATA-box binding protein-associated factor 1 (TAF1) gene."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission",
+      "authors": "Wang G, Sun P, Yang B, Wang Y, Zhou T, Shi Y, Fang G, Li F, Cai W, Huang W, Cui C, Gao H, Ye R, Liu Z, Wang L, Liu J, Zhan S, Wang S.",
+      "journal": "Cell",
+      "date": "2026-11-19",
+      "url": "https://doi.org/10.1016/j.cell.2026.10.049",
+      "doi": "10.1016/j.cell.2026.10.049",
+      "abstract": "Anopheles stephensi, a malaria-transmitting mosquito, has invaded Africa and rapidly adapts to the high temperatures in urban settings. However, the molecular basis of its thermal adaptation remains unclear. Here, we identified a variant of a 5-kb deletion in the circadian clock gene timeless (tim<sup>-5kb</sup>) that rose to high frequency after 3 years of rearing at high laboratory temperatures.",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "cell",
+      "topic": "life-science",
+      "flagship": true,
+      "summary_bullets": [
+        "Focus: A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission.",
+        "Anopheles stephensi, a malaria-transmitting mosquito, has invaded Africa and rapidly adapts to the high temperatures in urban settings.",
+        "However, the molecular basis of its thermal adaptation remains unclear."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Genomic surveillance reveals age-structured SARS-CoV-2 transmission across settings",
+      "authors": "Moreno GK, Brock-Fisher T, Krasilnikova LA, Schaffner SF, Burns M, Casiello CE, Messer KS, Petros B, Specht I, DeRuff KC, Siddle KJ, Loreth C, Fitzgerald NA, Rooke HM, Gabriel SB, Smole S, Wohl S, Park DJ, Madoff LC, Brown CM, MacInnis BL, Sabeti PC.",
+      "journal": "Cell",
+      "date": "2026-11-19",
+      "url": "https://doi.org/10.1016/j.cell.2026.10.051",
+      "doi": "10.1016/j.cell.2026.10.051",
+      "abstract": "Understanding respiratory virus transmission requires integrating pathogen genomic data with detailed epidemiological context. We analyzed >85,000 SARS-CoV-2 genomes linked to epidemiological data collected in Massachusetts from November 2021 to January 2023. Collected in 666 settings, including schools, colleges, and skilled nursing facilities, this dataset enabled direct comparison of within-set",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "cell",
+      "topic": "life-science",
+      "flagship": true,
+      "summary_bullets": [
+        "Focus: Genomic surveillance reveals age-structured SARS-CoV-2 transmission across settings.",
+        "Understanding respiratory virus transmission requires integrating pathogen genomic data with detailed epidemiological context.",
+        "We analyzed >85,000 SARS-CoV-2 genomes linked to epidemiological data collected in Massachusetts from November 2021 to January 2023."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Bacteria and viruses team up to hasten the demise of algal blooms",
+      "authors": "",
+      "journal": "Nature",
+      "date": "2026-11-19",
+      "url": "https://doi.org/10.1038/d41586-026-03606-x",
+      "doi": "10.1038/d41586-026-03606-x",
+      "abstract": "",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "nature",
+      "topic": "life-science",
+      "flagship": true,
+      "summary_bullets": [
+        "Bacteria and viruses team up to hasten the demise of algal blooms."
+      ],
+      "summary_kind": "headline"
+    },
+    {
+      "title": "Sore throat? The brain has surprising control over how ill you feel",
+      "authors": "Kozlov M.",
+      "journal": "Nature",
+      "date": "2026-11-19",
+      "url": "https://doi.org/10.1038/d41586-026-03774-w",
+      "doi": "10.1038/d41586-026-03774-w",
+      "abstract": "",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "nature",
+      "topic": "life-science",
+      "flagship": true,
+      "summary_bullets": [
+        "Sore throat? The brain has surprising control over how ill you feel."
       ],
       "summary_kind": "headline"
     },
@@ -2766,122 +2882,6 @@
         "We applied DNA Typewriter, a sequential molecular recorder, to record the cell lineage of a mouse over nearly 2 weeks of development."
       ],
       "summary_kind": "abstract"
-    },
-    {
-      "title": "Genome writing reveals SVA retrotransposon consequences in X-linked dystonia-parkinsonism",
-      "authors": "Zhang W, Zhao Y, Prakash P, Appleby H, Barriball K, Capponi S, Jiang Q, Wudzinska AM, Westerdahl JR, Maza AM, Mangiameli K, Vaine CA, Ellis G, Rahman N, Markovic S, Mishkit O, Limberg KC, Maurano MT, Wadghiri YZ, Kim SY, Wheeler VC, Timmers HTM, Bragg DC, Liddelow SA, Brosh R, Boeke JD.",
-      "journal": "Cell",
-      "date": "2026-11-19",
-      "url": "https://doi.org/10.1016/j.cell.2026.07.057",
-      "doi": "10.1016/j.cell.2026.07.057",
-      "abstract": "Human retrotransposon insertions are often associated with diseases. Regarding neurodegenerative X-linked dystonia-parkinsonism (XDP), a human-specific SINE-VNTR-Alu (SVA) subfamily F retrotransposon was inserted in intron 32 of the TAF1 gene. Here, we genomically rewrote a portion of the mouse Taf1 allele with the corresponding 78-kb XDP patient-derived TAF1 allele. In mouse embryonic stem cells ",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "cell",
-      "topic": "life-science",
-      "flagship": true,
-      "summary_bullets": [
-        "Focus: Genome writing reveals SVA retrotransposon consequences in X-linked dystonia-parkinsonism.",
-        "Human retrotransposon insertions are often associated with diseases.",
-        "Regarding neurodegenerative X-linked dystonia-parkinsonism (XDP), a human-specific SINE-VNTR-Alu (SVA) subfamily F retrotransposon was inserted in intron 32 of the TAF1 gene."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Myelin pathology is a key feature of X-linked dystonia-parkinsonism",
-      "authors": "Prakash P, Limberg KC, Zhang W, Zhao Y, Laborc KF, O'Keeffe A, Appleby H, Vilnaigre BC, O'Dea MR, Fernandez-Cerado C, Legarda GPA, Sy M, Muñoz EL, Ang MAC, Diesta CCE, Han J, Norenberg E, Penney EB, Bragg DC, Mar AC, Brosh R, Boeke JD, Liddelow SA.",
-      "journal": "Cell",
-      "date": "2026-11-19",
-      "url": "https://doi.org/10.1016/j.cell.2026.10.046",
-      "doi": "10.1016/j.cell.2026.10.046",
-      "abstract": "X-linked dystonia-parkinsonism (XDP) is an adult-onset movement disorder predominantly affecting males of Filipino descent. It is caused by the insertion of a SINE-variable number of tandem repeat (VNTR)-Alu subfamily F (SVA_F) retrotransposon in the TATA-box binding protein-associated factor 1 (TAF1) gene. A barrier to XDP research has been the lack of animal models. Here, we introduce a conditio",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "cell",
-      "topic": "life-science",
-      "flagship": true,
-      "summary_bullets": [
-        "Focus: Myelin pathology is a key feature of X-linked dystonia-parkinsonism.",
-        "X-linked dystonia-parkinsonism (XDP) is an adult-onset movement disorder predominantly affecting males of Filipino descent.",
-        "It is caused by the insertion of a SINE-variable number of tandem repeat (VNTR)-Alu subfamily F (SVA_F) retrotransposon in the TATA-box binding protein-associated factor 1 (TAF1) gene."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission",
-      "authors": "Wang G, Sun P, Yang B, Wang Y, Zhou T, Shi Y, Fang G, Li F, Cai W, Huang W, Cui C, Gao H, Ye R, Liu Z, Wang L, Liu J, Zhan S, Wang S.",
-      "journal": "Cell",
-      "date": "2026-11-19",
-      "url": "https://doi.org/10.1016/j.cell.2026.10.049",
-      "doi": "10.1016/j.cell.2026.10.049",
-      "abstract": "Anopheles stephensi, a malaria-transmitting mosquito, has invaded Africa and rapidly adapts to the high temperatures in urban settings. However, the molecular basis of its thermal adaptation remains unclear. Here, we identified a variant of a 5-kb deletion in the circadian clock gene timeless (tim<sup>-5kb</sup>) that rose to high frequency after 3 years of rearing at high laboratory temperatures.",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "cell",
-      "topic": "life-science",
-      "flagship": true,
-      "summary_bullets": [
-        "Focus: A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission.",
-        "Anopheles stephensi, a malaria-transmitting mosquito, has invaded Africa and rapidly adapts to the high temperatures in urban settings.",
-        "However, the molecular basis of its thermal adaptation remains unclear."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Genomic surveillance reveals age-structured SARS-CoV-2 transmission across settings",
-      "authors": "Moreno GK, Brock-Fisher T, Krasilnikova LA, Schaffner SF, Burns M, Casiello CE, Messer KS, Petros B, Specht I, DeRuff KC, Siddle KJ, Loreth C, Fitzgerald NA, Rooke HM, Gabriel SB, Smole S, Wohl S, Park DJ, Madoff LC, Brown CM, MacInnis BL, Sabeti PC.",
-      "journal": "Cell",
-      "date": "2026-11-19",
-      "url": "https://doi.org/10.1016/j.cell.2026.10.051",
-      "doi": "10.1016/j.cell.2026.10.051",
-      "abstract": "Understanding respiratory virus transmission requires integrating pathogen genomic data with detailed epidemiological context. We analyzed >85,000 SARS-CoV-2 genomes linked to epidemiological data collected in Massachusetts from November 2021 to January 2023. Collected in 666 settings, including schools, colleges, and skilled nursing facilities, this dataset enabled direct comparison of within-set",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "cell",
-      "topic": "life-science",
-      "flagship": true,
-      "summary_bullets": [
-        "Focus: Genomic surveillance reveals age-structured SARS-CoV-2 transmission across settings.",
-        "Understanding respiratory virus transmission requires integrating pathogen genomic data with detailed epidemiological context.",
-        "We analyzed >85,000 SARS-CoV-2 genomes linked to epidemiological data collected in Massachusetts from November 2021 to January 2023."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Bacteria and viruses team up to hasten the demise of algal blooms",
-      "authors": "",
-      "journal": "Nature",
-      "date": "2026-11-19",
-      "url": "https://doi.org/10.1038/d41586-026-03606-x",
-      "doi": "10.1038/d41586-026-03606-x",
-      "abstract": "",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "nature",
-      "topic": "life-science",
-      "flagship": true,
-      "summary_bullets": [
-        "Bacteria and viruses team up to hasten the demise of algal blooms."
-      ],
-      "summary_kind": "headline"
-    },
-    {
-      "title": "Sore throat? The brain has surprising control over how ill you feel",
-      "authors": "Kozlov M.",
-      "journal": "Nature",
-      "date": "2026-11-19",
-      "url": "https://doi.org/10.1038/d41586-026-03774-w",
-      "doi": "10.1038/d41586-026-03774-w",
-      "abstract": "",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "nature",
-      "topic": "life-science",
-      "flagship": true,
-      "summary_bullets": [
-        "Sore throat? The brain has surprising control over how ill you feel."
-      ],
-      "summary_kind": "headline"
     },
     {
       "title": "TransA-MERFISH reveals divergent post-retinal direction-selective circuits",
