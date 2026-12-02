@@ -3,7 +3,7 @@ layout: paper
 title: "Antifungal drug resistance in Candida auris: molecular mechanisms and emerging therapeutic approaches"
 description: "A Trends in Microbiology review of multidrug-resistance mechanisms in Candida auris and emerging antifungal discovery and treatment strategies."
 authors: Trinh Phan-Canh, Adelheid Elbe-Bürger, Karl Kuchler
-image: "/images/papers/trendsmicro-antifungal-resistance-2026.svg"
+image: "/images/papers/trendsmicro-antifungal-resistance-issue-cover.gif"
 image_width: 160
 year: 2026
 ref: "Phan-Canh et al. 2026. Trends in Microbiology 34(12): 1294–1314."
