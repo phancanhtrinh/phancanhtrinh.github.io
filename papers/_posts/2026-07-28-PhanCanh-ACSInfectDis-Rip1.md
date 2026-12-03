@@ -10,6 +10,8 @@ pdf: https://doi.org/10.1021/acsinfecdis.5c01058
 doi: 10.1021/acsinfecdis.5c01058
 ---
 
+**Cover feature:** This work is featured on the cover of [ACS Infectious Diseases](https://pubs.acs.org/journal/aidcbc).
+
 # Summary
 
 *Candida auris* is an emerging fungal pathogen causing invasive infections in immunocompromised patients, with mortality rates reaching up to 60%. Pronounced drug resistance makes treatment failure common, and so does antifungal tolerance — a phenomenon enabling pathogen survival at supra-MIC concentrations without resistance mutations.
