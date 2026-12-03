@@ -92,6 +92,13 @@ layout: default
 						{% if p.url %}<a class="off" href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
 					</div>
 					<div class="cv-pub-venue"><em>{{ p.journal }}</em>, {{ p.year }}{% if p.status %} &middot; <span class="cv-status">{{ p.status }}</span>{% endif %}</div>
+					{% if p.notes %}
+					<ul class="cv-pub-notes">
+						{% for n in p.notes %}
+						<li>{{ n }}</li>
+						{% endfor %}
+					</ul>
+					{% endif %}
 				</li>
 				{% endfor %}
 			</ol>
