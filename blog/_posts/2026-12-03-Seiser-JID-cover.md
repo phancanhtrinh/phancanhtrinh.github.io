@@ -13,5 +13,3 @@ Our study, **“Human keratinocytes and fibroblasts coordinate early cutaneous i
 Congratulations to Saskia and the whole team! It is wonderful to see our collaboration on *C. auris* and skin immunity recognized in this way.
 
 [Read about the study](/papers/Seiser-JID-2026/) · [Read the paper](https://doi.org/10.1016/j.jid.2026.06.1279) · [Visit JID](https://www.jidonline.org/)
-
-![Journal of Investigative Dermatology cover, December 2026, Volume 146, Issue 12](/images/papers/jid-december-2026-cover.png)
