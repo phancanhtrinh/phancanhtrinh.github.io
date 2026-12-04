@@ -3,6 +3,7 @@ layout: post
 title: Our Candida auris collaboration is featured on the cover of JID
 author: Phan-Canh Trinh
 image: /images/papers/jid-december-2026-cover.png
+image_width: 280
 link: https://www.jidonline.org/
 ---
 
