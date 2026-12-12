@@ -1,16 +1,17 @@
 ---
 layout: paper
 title: Cytochrome bc1 Catalytic Subunit Rip1 Modulates Antifungal Tolerance in Candida auris
-authors: Trinh Phan-Canh, Michaela Lackner, Manjula Chauhan, Lisa-Maria Zenz, Neeraj Chauhan, Karl Kuchler
-image: /images/papers/acsinfectdis-rip1.png
+authors: Trinh Phan-Canh, Michaela Lackner, Manju Chauhan, Lisa-Maria Zenz, Neeraj Chauhan, Karl Kuchler
+image: /images/papers/acs-infectious-diseases-december-2026-cover.jpg
+image_width: 280
 year: 2026
-ref: Phan-Canh et al. 2026. ACS Infectious Diseases.
-journal: "ACS Infectious Diseases."
+ref: "Phan-Canh et al. 2026. ACS Infectious Diseases 12(12): 3888–3897."
+journal: "ACS Infectious Diseases 12(12): 3888–3897."
 pdf: https://doi.org/10.1021/acsinfecdis.5c01058
 doi: 10.1021/acsinfecdis.5c01058
 ---
 
-**Cover feature:** This work is featured on the cover of [ACS Infectious Diseases](https://pubs.acs.org/journal/aidcbc).
+**Front cover (December 11, 2026, Volume 12, Issue 12):** This work is featured on the front cover of [ACS Infectious Diseases](https://pubs.acs.org/toc/aidcbc/12/12). The scanning electron microscopy image depicts *Candida auris* colonizing human skin around a hair shaft. Cover image credit: Doris Moser and Trinh Phan-Canh, Medical University of Vienna.
 
 # Summary
 
