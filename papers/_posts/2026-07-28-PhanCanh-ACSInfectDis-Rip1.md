@@ -11,7 +11,7 @@ pdf: https://doi.org/10.1021/acsinfecdis.5c01058
 doi: 10.1021/acsinfecdis.5c01058
 ---
 
-**Front cover (December 11, 2026, Volume 12, Issue 12):** This work is featured on the front cover of [ACS Infectious Diseases](https://pubs.acs.org/toc/aidcbc/12/12). The scanning electron microscopy image depicts *Candida auris* colonizing human skin around a hair shaft. Cover image credit: Doris Moser and Trinh Phan-Canh, Medical University of Vienna.
+**Front cover (December 11, 2026, Volume 12, Issue 12):** This work is featured on the front cover of [ACS Infectious Diseases](https://pubs.acs.org/aidcbc/issue/12/12). The scanning electron microscopy image depicts *Candida auris* colonizing human skin around a hair shaft. Cover image credit: Doris Moser and Trinh Phan-Canh, Medical University of Vienna.
 
 # Summary
 
