@@ -1,76 +1,47 @@
 {
-  "generated_at": "2026-12-18T16:43:59Z",
+  "generated_at": "2026-12-20T16:00:54Z",
   "window_days": 14,
   "count": 140,
   "topic_counts": {
     "spatial": 21,
-    "synthetic": 10,
+    "synthetic": 9,
     "focus": 30,
-    "life-science": 79
+    "life-science": 80
   },
   "attention": {
-    "generated_at": "2026-12-18T16:43:57Z",
+    "generated_at": "2026-12-20T16:00:51Z",
     "window_days": 15,
     "momentum_days": 7,
     "altmetric_enabled": false,
     "top": [
       {
-        "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
-        "authors": "Namen S, Pandey G, Panni UY, Willoughby CJ, Cancado de Faria R, Kwon E, Naismith T, Longtine ER, Lu Y, Sharma S, Vinukonda A, Bognar P, Kim AB, Singhal K, Yan B, Griffith OL, Griffith M, Bhakta A, Choi S, Johnson N, DeNardo DG, Schreiber RD, Lichti CF, DeSelm CJ.",
-        "journal": "Nature",
-        "date": "2026-12-16",
-        "url": "https://doi.org/10.1038/s41586-026-11413-7",
-        "doi": "10.1038/s41586-026-11413-7",
-        "abstract": "Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape<sup>1-3</sup>. Conversely, type 1 conventional dendritic cells (DC1s) are specialized to cross-prime diverse T cell responses<sup>4-7</sup>, but lack the pathogen-derived signals required for strong activation<sup>8</sup> in 'self'-derived tumours. Efforts to hard-wire ",
+        "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+        "authors": "Ma J, Aagaard A, Bechsgaard J, Ebert A, Porsborg PS, Kovacic I, Mak S, Nesme J, Gilbert MTP, Andersen P, Villesen P, Bilde T, Schierup MH.",
+        "journal": "Science (New York, N.Y.)",
+        "date": "2026-12-17",
+        "url": "https://doi.org/10.1126/science.aeb4028",
+        "doi": "10.1126/science.aeb4028",
+        "abstract": "Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. We investigated this question in the spider genus <i>Stegodyphus</i>, in which sociality evolved independently three times within the past million years and is associated with reduced effective population sizes (<i>N</i><sub>e</sub>). Each transition to sociality was associated with an approximat",
         "citation_count": 0,
         "source": "journal",
-        "journal_family": "nature",
-        "topic": "focus",
+        "journal_family": "science",
+        "topic": "life-science",
         "flagship": true,
         "summary_bullets": [
-          "Focus: CAR-DC1s drive polyclonal neoantigen-specific immunity.",
-          "Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape1-3.",
-          "Conversely, type 1 conventional dendritic cells (DC1s) are specialized to cross-prime diverse T cell responses4-7, but lack the pathogen-derived signals required for strong activation8 in 'self'-derived tumours."
+          "Focus: Repeated evolution of sociality is associated with reduced mutation rates in spiders.",
+          "Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear.",
+          "We investigated this question in the spider genus Stegodyphus, in which sociality evolved independently three times within the past million years and is associated with reduced effective population…"
         ],
         "summary_kind": "abstract",
         "bluesky_mentions": 1,
-        "bluesky_engagement": 0,
-        "media_mentions": 4,
+        "bluesky_engagement": 14,
+        "media_mentions": 3,
         "altmetric_score": 0,
         "x_mentions": 0,
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 39.0
-      },
-      {
-        "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
-        "authors": "Zhu J, Luo Z, Xu J, Tong Y, Zhang Z, Li Y, Yuan J, Chen Y, Patwari K, Han Z, Hu Z, Zeng Y, Fitzgerald E, Yamagata HM, He Z, Hymms B, Zhao H, Chalom O, Wang J, Ang MJY, Kim D, Fan W, Alameh MG, Melamed JR, Weissman D, Mitchell MJ.",
-        "journal": "Nature",
-        "date": "2026-12-09",
-        "url": "https://doi.org/10.1038/s41586-026-11131-0",
-        "doi": "10.1038/s41586-026-11131-0",
-        "abstract": "Messenger RNA-lipid nanoparticle (mRNA-LNP) vaccines elicit humoral and cellular immunity across infectious disease and cancer<sup>1-3</sup>, but ageing can compromise antibody and T cell responses to mRNA vaccination<sup>4-7</sup>. Here we show that small extracellular vesicles isolated from lipopolysaccharide-activated macrophages of young donors (YoungEV) enhance mRNA-LNP vaccination by transie",
-        "citation_count": 0,
-        "source": "journal",
-        "journal_family": "nature",
-        "topic": "focus",
-        "flagship": true,
-        "summary_bullets": [
-          "Focus: Young donor extracellular vesicles enhance mRNA vaccination in aged mice.",
-          "Messenger RNA-lipid nanoparticle (mRNA-LNP) vaccines elicit humoral and cellular immunity across infectious disease and cancer 1-3 , but ageing can compromise antibody and T cell responses to mRNA…",
-          "Here we show that small extracellular vesicles isolated from lipopolysaccharide-activated macrophages of young donors (YoungEV) enhance mRNA-LNP vaccination by transie."
-        ],
-        "summary_kind": "abstract",
-        "bluesky_mentions": 0,
-        "bluesky_engagement": 0,
-        "media_mentions": 4,
-        "altmetric_score": 0,
-        "x_mentions": 0,
-        "citation_growth": 0,
-        "x_growth": 0,
-        "altmetric_growth": 0,
-        "attention_score": 34.9
+        "attention_score": 34.2
       },
       {
         "title": "TREX1 mislocalization enables PROTAC therapy for a genetic disease",
@@ -99,7 +70,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 28.1
+        "attention_score": 27.8
       },
       {
         "title": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain",
@@ -128,7 +99,36 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 25.9
+        "attention_score": 25.6
+      },
+      {
+        "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+        "authors": "Namen S, Pandey G, Panni UY, Willoughby CJ, Cancado de Faria R, Kwon E, Naismith T, Longtine ER, Lu Y, Sharma S, Vinukonda A, Bognar P, Kim AB, Singhal K, Yan B, Griffith OL, Griffith M, Bhakta A, Choi S, Johnson N, DeNardo DG, Schreiber RD, Lichti CF, DeSelm CJ.",
+        "journal": "Nature",
+        "date": "2026-12-16",
+        "url": "https://doi.org/10.1038/s41586-026-11413-7",
+        "doi": "10.1038/s41586-026-11413-7",
+        "abstract": "Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape<sup>1-3</sup>. Conversely, type 1 conventional dendritic cells (DC1s) are specialized to cross-prime diverse T cell responses<sup>4-7</sup>, but lack the pathogen-derived signals required for strong activation<sup>8</sup> in 'self'-derived tumours. Efforts to hard-wire ",
+        "citation_count": 0,
+        "source": "journal",
+        "journal_family": "nature",
+        "topic": "focus",
+        "flagship": true,
+        "summary_bullets": [
+          "Focus: CAR-DC1s drive polyclonal neoantigen-specific immunity.",
+          "Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape1-3.",
+          "Conversely, type 1 conventional dendritic cells (DC1s) are specialized to cross-prime diverse T cell responses4-7, but lack the pathogen-derived signals required for strong activation8 in 'self'-derived tumours."
+        ],
+        "summary_kind": "abstract",
+        "bluesky_mentions": 1,
+        "bluesky_engagement": 0,
+        "media_mentions": 2,
+        "altmetric_score": 0,
+        "x_mentions": 0,
+        "citation_growth": 0,
+        "x_growth": 0,
+        "altmetric_growth": 0,
+        "attention_score": 22.6
       },
       {
         "title": "Androgen deprivation induces prostate epithelial ferroptosis",
@@ -157,36 +157,7 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 22.1
-      },
-      {
-        "title": "Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity",
-        "authors": "Jiang A, Kim SY, Shinkre R, Bersuker K, Fetterman R, Thorup JR, Damon A, Nguyen K, Bi K, Xie H, Huang HT, Zhao X, Tsao HW, Huang AY, Tarantino G, Perera JJ, Chinai J, Chuong CL, Cheruiyot C, Fu C, Shirley CA, Harding FA, Firestone A, Liu D, Root DE, Doench JG, Sellers WR, Udeshi ND, Carr SA, Stokoe D, Yates KB, Manguso RT.",
-        "journal": "Nature",
-        "date": "2026-12-09",
-        "url": "https://doi.org/10.1038/s41586-026-11404-8",
-        "doi": "10.1038/s41586-026-11404-8",
-        "abstract": "CRISPR screens offer a robust, unbiased method to identify new therapeutic targets in tumour immunity. However, genetic redundancy among paralogous genes frequently masks key regulatory pathways, as loss of a single gene is often insufficient to generate a phenotype<sup>1,2</sup>. Here we systematically interrogated paralogue redundancy in cancer immune evasion using large-scale in vivo multiplexe",
-        "citation_count": 0,
-        "source": "journal",
-        "journal_family": "nature",
-        "topic": "synthetic",
-        "flagship": true,
-        "summary_bullets": [
-          "Focus: Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity.",
-          "CRISPR screens offer a robust, unbiased method to identify new therapeutic targets in tumour immunity.",
-          "However, genetic redundancy among paralogous genes frequently masks key regulatory pathways, as loss of a single gene is often insufficient to generate a phenotype 1,2."
-        ],
-        "summary_kind": "abstract",
-        "bluesky_mentions": 0,
-        "bluesky_engagement": 0,
-        "media_mentions": 2,
-        "altmetric_score": 0,
-        "x_mentions": 0,
-        "citation_growth": 0,
-        "x_growth": 0,
-        "altmetric_growth": 0,
-        "attention_score": 21.9
+        "attention_score": 21.8
       },
       {
         "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
@@ -213,36 +184,65 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 20.8
+        "attention_score": 20.5
       },
       {
-        "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
-        "authors": "Bian Y, Chandran S, Liu Q, Aboketaf A, Lee WS, Stanev T, Ding H, Garofolo J, Zhang M, Popielarski B, Brahma M, Benjamin S, Hedges C, Sorbara M, Kim J, Chowdhury Z, Ramachandran K, Pal S, Hirokawa T, Holt J, Rakowski M, Gong M, Dezfulian K, Shah M, Wong H, Diglio P, Cadieux B, Smith D, Ayala J, Sahin A, Snow E, Giewont K, Mulfinger B, Sporer R, Chrostowski L, Reed G, Bergman K, Bowers JE.",
-        "journal": "Nature",
-        "date": "2026-12-16",
-        "url": "https://doi.org/10.1038/s41586-026-11314-9",
-        "doi": "10.1038/s41586-026-11314-9",
-        "abstract": "The explosive growth of artificial intelligence and high-performance computing workloads is placing increasingly stringent demands on optical interconnects for fast, reliable and mass-manufacturable photonic receivers<sup>1-3</sup>. Ge-on-Si photodetectors have demonstrated impressive bandwidth and responsivity, yet large-signal operation beyond 400 Gbps per wavelength has remained largely inacces",
+        "title": "Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation",
+        "authors": "Tjahjono N, Min JY, Chouinard JA, Mendonça PRF, Jin Y, Farrants H, Okada D, Oswell CS, Inagaki H, Schreiter ER, Corder G, Lavis LD, Andreoni A, Isacoff EY, Tian L.",
+        "journal": "Cell",
+        "date": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.cell.2026.11.033",
+        "doi": "10.1016/j.cell.2026.11.033",
+        "abstract": "Neural computation relies on the integration of neurotransmitters, neuromodulators, and intracellular signal transduction. However, the direct measurement of these interactions has been limited by spectral overlap among existing tools. Here, we introduce iHaloGluSnFR, a family of chemigenetic glutamate sensors, permitting multiplexed optical measurement of excitatory neurotransmission alongside ot",
         "citation_count": 0,
         "source": "journal",
-        "journal_family": "nature",
-        "topic": "focus",
+        "journal_family": "cell",
+        "topic": "life-science",
         "flagship": true,
         "summary_bullets": [
-          "Focus: Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors.",
-          "The explosive growth of artificial intelligence and high-performance computing workloads is placing increasingly stringent demands on optical interconnects for fast, reliable and mass-manufacturable photonic receivers1-3.",
-          "Ge-on-Si photodetectors have demonstrated impressive bandwidth and responsivity, yet large-signal operation beyond 400 Gbps per wavelength has remained largely inaccessible in fo."
+          "Focus: Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation.",
+          "Neural computation relies on the integration of neurotransmitters, neuromodulators, and intracellular signal transduction.",
+          "However, the direct measurement of these interactions has been limited by spectral overlap among existing tools."
         ],
         "summary_kind": "abstract",
-        "bluesky_mentions": 1,
+        "bluesky_mentions": 0,
         "bluesky_engagement": 0,
-        "media_mentions": 1,
+        "media_mentions": 2,
         "altmetric_score": 0,
         "x_mentions": 0,
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 14.9
+        "attention_score": 17.9
+      },
+      {
+        "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+        "authors": "Li Y, Nie C, Zheng D, Yan N, Wang X, Ma C, Liu X, Hao L, Guo P, Liu Z.",
+        "journal": "Science (New York, N.Y.)",
+        "date": "2026-12-17",
+        "url": "https://doi.org/10.1126/science.aec6639",
+        "doi": "10.1126/science.aec6639",
+        "abstract": "Inorganic cation-exchanged zeolites are pivotal for gas storage and separation, yet atomic-scale elucidation of pressure-dependent structural evolution and host-guest chemistry in flexible nanosized zeolites remain extremely challenging. Herein, we establish a gas adsorption crystallography strategy by integrating a custom-designed sample pretreatment system with three-dimensional electron diffrac",
+        "citation_count": 0,
+        "source": "journal",
+        "journal_family": "science",
+        "topic": "life-science",
+        "flagship": true,
+        "summary_bullets": [
+          "Focus: Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites.",
+          "Inorganic cation-exchanged zeolites are pivotal for gas storage and separation, yet atomic-scale elucidation of pressure-dependent structural evolution and host-guest chemistry in flexible nanosized zeolites remain extremely challenging.",
+          "Herein, we establish a gas adsorption crystallography strategy by integrating a custom-designed sample pretreatment system with three-dimensional electron diffrac."
+        ],
+        "summary_kind": "abstract",
+        "bluesky_mentions": 0,
+        "bluesky_engagement": 0,
+        "media_mentions": 2,
+        "altmetric_score": 0,
+        "x_mentions": 0,
+        "citation_growth": 0,
+        "x_growth": 0,
+        "altmetric_growth": 0,
+        "attention_score": 17.8
       },
       {
         "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in &lt;i&gt;BAP1&lt;/i&gt;-deficient cancers",
@@ -271,120 +271,553 @@
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 14.0
+        "attention_score": 13.7
       },
       {
-        "title": "Peptide cuts weight and appetite - without side effects of GLP-1 drugs. ",
-        "authors": "",
-        "journal": "Nature",
+        "title": "A stalled 100,000-year-old human expansion wave out of Africa",
+        "authors": "Rose JI, Garba R, Arnold LJ, Usyk VI, Chlachula D, Adameková K, Samawi O, Dellmour RW, Al Mahrooqi A, Al Mahri A, Kameník J, Bicho N, Černý V, Khaleel O, Beshkani A, Meredith-Williams M, Cooper A, Marks AE.",
+        "journal": "Science (New York, N.Y.)",
         "date": "2026-12-17",
-        "url": "https://doi.org/10.1038/d41586-026-04072-1",
-        "doi": "10.1038/d41586-026-04072-1",
-        "abstract": "",
+        "url": "https://doi.org/10.1126/science.aeg9511",
+        "doi": "10.1126/science.aeg9511",
+        "abstract": "<i>Homo sapiens</i> dispersed out of Africa repeatedly before 80,000 years ago, but as far as we know, these dispersals left no detectable genetic ancestry in living non-Africans. Why they failed is unclear. We present luminescence ages from southern Oman for Nubian Levallois, a stone tool tradition that spread from the Nile Valley (approximately 150,000 years ago) to southern Arabia and the Levan",
         "citation_count": 0,
         "source": "journal",
-        "journal_family": "nature",
+        "journal_family": "science",
         "topic": "life-science",
         "flagship": true,
         "summary_bullets": [
-          "Peptide cuts weight and appetite - without side effects of GLP-1 drugs."
+          "Focus: A stalled 100,000-year-old human expansion wave out of Africa.",
+          "Homo sapiens dispersed out of Africa repeatedly before 80,000 years ago, but as far as we know, these dispersals left no detectable genetic ancestry in living non-Africans.",
+          "Why they failed is unclear."
         ],
-        "summary_kind": "headline",
-        "bluesky_mentions": 3,
-        "bluesky_engagement": 1,
+        "summary_kind": "abstract",
+        "bluesky_mentions": 2,
+        "bluesky_engagement": 16,
         "media_mentions": 0,
         "altmetric_score": 0,
         "x_mentions": 0,
         "citation_growth": 0,
         "x_growth": 0,
         "altmetric_growth": 0,
-        "attention_score": 12.5
+        "attention_score": 13.5
       }
     ]
   },
   "papers": [
     {
-      "title": "kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9",
-      "authors": "Hera, M. R., Navid, W. A. A., Udoy, F. A., Rahman, A., Pachter, L., Rahman, A.",
+      "title": "Spatial Multiplex Immunofluorescence Language Engine (SMILE) facilitates conversation-based proteomics imaging analysis",
+      "authors": "Dyer, E. C., Schurch, M., Kadam, N., Lotter, W., Durkee, M. S., Pearson, A. T., Michor, F.",
       "journal": "bioRxiv (preprint)",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.1101/869115",
-      "doi": "10.1101/869115",
-      "abstract": "Designing specific guide RNAs for CRISPR/Cas9 typically relies on reference genomes, which limits the applicability in non-model organisms and fails to account for individual-specific genomic variations. To address this, we present a reference-free method for single-guide RNA (sgRNA) design that operates directly on raw sequencing reads, implemented in a tool called kRISP-meR. Instead of relying o",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.12.773501",
+      "doi": "10.64898/2026.12.12.773501",
+      "abstract": "Multiplex immunofluorescence (mIF) imaging captures the spatial organization of the tumor immune microenvironment at single-cell resolution, but its interpretation requires computational expertise. We present the Spatial Multiplex Immunofluorescence Language Engine (SMILE), a conversational vision-language model (VLM) for mIF trained on text derived entirely from measured spatial metrics. Using 58",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: Spatial Multiplex Immunofluorescence Language Engine (SMILE) facilitates conversation-based proteomics imaging analysis.",
+        "Multiplex immunofluorescence (mIF) imaging captures the spatial organization of the tumor immune microenvironment at single-cell resolution, but its interpretation requires computational expertise.",
+        "We present the Spatial Multiplex Immunofluorescence Language Engine (SMILE), a conversational vision-language model (VLM) for mIF trained on text derived entirely from measured spatial metrics."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Context-dependent and non-reciprocal responses of miR-1185-1-3p to its predicted targets accompanied by broad transcriptional alterations across gliomas and non-glioma cancer models",
+      "authors": "Zhang, Y., Wang, J., Yang, H., Lin, X., Qin, C., Zhang, P.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.12.773511",
+      "doi": "10.64898/2026.12.12.773511",
+      "abstract": "Abstract MicroRNAs are well documented to repress target translation via 3'UTR interactions. Using a microRNA sponge, we preliminarily identified miR-1185-1-3p as a novel up-regulatory intermediate for PLK1 downregulation in U87 cells with VAMP5 knockdown plus NDRG4 overexpression, yet this effect was cell-line-dependent, as the sponge failed to reduce PLK1 in T98G. We thus validated the strategy'",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: Context-dependent and non-reciprocal responses of miR-1185-1-3p to its predicted targets accompanied by broad transcriptional alterations across gliomas and non-glioma cancer models.",
+        "Abstract MicroRNAs are well documented to repress target translation via 3'UTR interactions.",
+        "Using a microRNA sponge, we preliminarily identified miR-1185-1-3p as a novel up-regulatory intermediate for PLK1 downregulation in U87 cells with VAMP5 knockdown plus NDRG4 overexpression, yet this effect…"
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities",
+      "authors": "Adnan-Awad, S., Buchanan, A., Bhalla, R., Abacka, H., Shen, Y., Reyat, J. S., Potluri, S., Gurashi, K., Watson, S. C., Chen, P., North, D., Watson, E., Brierley, C. K., Psaila, B., Kellaway, S. G., Crossley, R., Mead, A., Gooding, S., Khan, A. O.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.12.773424",
+      "doi": "10.64898/2026.12.12.773424",
+      "abstract": "The tumour microenvironment shapes cancer progression and therapeutic resistance yet remains poorly captured in conventional patient profiling. Here, we establish patient-engrafted human bone marrow chimeroids as an experimental reference linking haematopoietic transcription to disease-associated niche states. Paired single-cell sequencing across four blood cancers reveals distinct remodelling pro",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities.",
+        "The tumour microenvironment shapes cancer progression and therapeutic resistance yet remains poorly captured in conventional patient profiling.",
+        "Here, we establish patient-engrafted human bone marrow chimeroids as an experimental reference linking haematopoietic transcription to disease-associated niche states."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "A learnable generalization of pseudobulking for single-cell RNA-seq",
+      "authors": "Untalan, M. Z. G., Ding, J., Vasconcellos Vargas, D.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.13.773755",
+      "doi": "10.64898/2026.12.13.773755",
+      "abstract": "Single-cell RNA sequencing (scRNA-seq) profiles describe the transcriptomic states of individual cells. Comparing these states reveals differences in transcriptional programs, which shows how cells behave, become diseased, recover and respond to their environment. However, these profiles are noisy, so profile denoising and pseudobulking are routinely used to make them more reliable. Here we presen",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: A learnable generalization of pseudobulking for single-cell RNA-seq.",
+        "Single-cell RNA sequencing (scRNA-seq) profiles describe the transcriptomic states of individual cells.",
+        "Comparing these states reveals differences in transcriptional programs, which shows how cells behave, become diseased, recover and respond to their environment."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "MADDIE: A human-supervised language model workflow aids analysis and biological interpretation of untargeted metabolomics experiments",
+      "authors": "Heath, H., De Pessemier, B., Patel, L., Wang, C. X., Lee, K., Seo, J. I., Caraballo-Rodriguez, A. M., Nelson, M. R., Zemlin, J., Charron-Lamoureux, V., Kang, K. B., Wang, M., Brito, A., Mannochio-Russo, H., Knight, R., La Frano, M. R., Dorrestein, P. C.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.12.773540",
+      "doi": "10.64898/2026.12.12.773540",
+      "abstract": "Untargeted metabolomics can reveal rich biology, but the complexity of analysis, annotation, and interpretation keeps it out of reach for non-experts. We created a human-supervised large language model skill that contextualizes data analysis around a user's question, hypothesis, or project goal. Applied to public datasets, it recovered published biology, identified previously unreported patterns, ",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: MADDIE: A human-supervised language model workflow aids analysis and biological interpretation of untargeted metabolomics experiments.",
+        "Untargeted metabolomics can reveal rich biology, but the complexity of analysis, annotation, and interpretation keeps it out of reach for non-experts.",
+        "We created a human-supervised large language model skill that contextualizes data analysis around a user's question, hypothesis, or project goal."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types",
+      "authors": "Keshk, O., Vayena, E., Masid, M., Kazuma, M., Hatzimanikatis, V.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.15.774350",
+      "doi": "10.64898/2026.12.15.774350",
+      "abstract": "Improving nutrient use in cattle requires understanding the metabolic capabilities of individual tissues. Here, we present iCow, a curated genome-scale reconstruction of Bos taurus metabolism that integrates genomic evidence with mammalian biochemical knowledge. We refined the reconstruction to support essential cellular functions and integrated it with transcriptomic data to generate an atlas of ",
+      "source": "preprint",
+      "topic": "life-science",
+      "summary_bullets": [
+        "Focus: iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types.",
+        "Improving nutrient use in cattle requires understanding the metabolic capabilities of individual tissues.",
+        "Here, we present iCow, a curated genome-scale reconstruction of Bos taurus metabolism that integrates genomic evidence with mammalian biochemical knowledge."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Long-read genome assembly and annotation of the European larch Larix decidua",
+      "authors": "Hinsinger, D. D., Berard, A., Le Clainche, I., Echarafi, Y., Canaguier, A., Benoit, V., Paques, L., Istace, B., Gavory, F., Aury, J.-M., Faivre Rampant, P.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.15.770732",
+      "doi": "10.64898/2026.12.15.770732",
+      "abstract": "European larch (Larix decidua Mill.) is a widespread conifer of the mountains of central and eastern Europe. We sequenced one individual with PacBio HiFi long reads (314 Gb from three SMRT cells) and assembled its nuclear genome into 1,044 contigs spanning 11.0 Gb, with a contig N50 of 71.7 Mb. The assembly contains 94.8% of the expected single-copy orthologs and has a consensus quality value of 6",
+      "source": "preprint",
+      "topic": "life-science",
+      "summary_bullets": [
+        "Focus: Long-read genome assembly and annotation of the European larch Larix decidua.",
+        "European larch (Larix decidua Mill.) is a widespread conifer of the mountains of central and eastern Europe.",
+        "We sequenced one individual with PacBio HiFi long reads (314 Gb from three SMRT cells) and assembled its nuclear genome into 1,044 contigs spanning 11.0 Gb, with a…"
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "A high-coverage Treponema pallidum genome from 17th century Norway reveals the first case of bejel in historical Europe",
+      "authors": "Pla-Diaz, M., Vagene, A., Denham, S. D., Christophersen, A., Arora, N., Gonzalez-Candelas, F., Gilbert, M. T. P., Schuenemann, V. J., Majander, K.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.14.773917",
+      "doi": "10.64898/2026.12.14.773917",
+      "abstract": "Bejel and yaws, two forms of endemic treponematosis closely related to syphilis, collectively represented a major public-health problem before the introduction of modern antibiotic treatment. The clinical importance of bejel derives from its potential progression to chronic disease. Early mucosal and cutaneous lesions can be followed by osseous involvement, persistent pain, cortical thickening and",
+      "source": "preprint",
+      "topic": "life-science",
+      "summary_bullets": [
+        "Focus: A high-coverage Treponema pallidum genome from 17th century Norway reveals the first case of bejel in historical Europe.",
+        "Bejel and yaws, two forms of endemic treponematosis closely related to syphilis, collectively represented a major public-health problem before the introduction of modern antibiotic treatment.",
+        "The clinical importance of bejel derives from its potential progression to chronic disease."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Handling missing background CpGs in MSA-based DunedinPACE using 196 paired blood measurements",
+      "authors": "Shoji, T., Nakaki, R.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-20",
+      "url": "https://doi.org/10.64898/2026.12.13.773730",
+      "doi": "10.64898/2026.12.13.773730",
+      "abstract": "The Methylation Screening Array lacks over half the background CpGs used to normalize DunedinPACE. This study compared omission, replacement with fixed reference values, and prediction of each specimen's missing distribution in 158 development and 38 validation pairs. After masking matched array coverage and quality-control losses in validation EPICv2 profiles, mean absolute errors were 0.0036, 0.",
+      "source": "preprint",
+      "topic": "life-science",
+      "summary_bullets": [
+        "Focus: Handling missing background CpGs in MSA-based DunedinPACE using 196 paired blood measurements.",
+        "The Methylation Screening Array lacks over half the background CpGs used to normalize DunedinPACE.",
+        "This study compared omission, replacement with fixed reference values, and prediction of each specimen's missing distribution in 158 development and 38 validation pairs."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology",
+      "authors": "Alvarez-Gonzalez, G., Williamson, J. J., Fulton, S., Ludlam, E. L., Ellis, H. M., Heap, J. T., Blount, B. A.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.18.775146",
+      "doi": "10.64898/2026.12.18.775146",
+      "abstract": "In synthetic biology, DNA toolkits commonly rely on regulatory parts characterised in isolation. As designs increase in complexity and size, emergent properties between these parts and their context can arise that compromise the assembly, integrity and long-term stability of constructs. To address this, we developed a hierarchical framework for identifying regulatory sequences across evolutionaril",
       "source": "preprint",
       "topic": "synthetic",
       "summary_bullets": [
-        "Focus: kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9.",
-        "Designing specific guide RNAs for CRISPR/Cas9 typically relies on reference genomes, which limits the applicability in non-model organisms and fails to account for individual-specific genomic variations.",
-        "To address this, we present a reference-free method for single-guide RNA (sgRNA) design that operates directly on raw sequencing reads, implemented in a tool called kRISP-meR."
+        "Focus: A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.",
+        "In synthetic biology, DNA toolkits commonly rely on regulatory parts characterised in isolation.",
+        "As designs increase in complexity and size, emergent properties between these parts and their context can arise that compromise the assembly, integrity and long-term stability of constructs."
       ],
       "summary_kind": "abstract"
     },
     {
-      "title": "Programmable Color and Optical Function in Engineered Living Materials",
-      "authors": "Blanch Asensio, M., Munoz-Guamuro, G., Muhovic, B., Duong, C. N., Weber, W.",
+      "title": "Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer",
+      "authors": "Smolyar, K., Qu, Y., Saunders, R. A., Joung, J., Kotliar, D., Jiang, J., Hickey, K. L., Muthukumar, G., Paulo, J. A., Garcia, K. C., Harper, J. W., Loh, K. M., Weissman, J. S.",
       "journal": "bioRxiv (preprint)",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.64898/2026.12.17.774826",
-      "doi": "10.64898/2026.12.17.774826",
-      "abstract": "Nearly every manufactured object is colored, yet almost none produces its own color. Instead, color is introduced through dyes, pigments, or coatings, often at substantial environmental cost. Living organisms work differently, generating optical properties from genetically encoded molecules assembled as they grow. Engineered Living Materials (ELMs) could, in principle, do the same, but existing ap",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.18.775265",
+      "doi": "10.64898/2026.12.18.775265",
+      "abstract": "The first lineage decision during gastrulation is the bifurcation of pluripotent stem cells into ectoderm and primitive streak. To identify its regulators, we combined genome-wide CRISPRi screening, Perturb-seq, and mechanistic studies during human pluripotent stem cell differentiation. Ectoderm differentiation entails multilayered downregulation of pluripotency factor NANOG at the protein, mRNA s",
       "source": "preprint",
-      "topic": "life-science",
+      "topic": "synthetic",
       "summary_bullets": [
-        "Focus: Programmable Color and Optical Function in Engineered Living Materials.",
-        "Nearly every manufactured object is colored, yet almost none produces its own color.",
-        "Instead, color is introduced through dyes, pigments, or coatings, often at substantial environmental cost."
+        "Focus: Causal mapping reveals a ubiquitin cascade that amplifies WNT signaling in differentiation and cancer.",
+        "The first lineage decision during gastrulation is the bifurcation of pluripotent stem cells into ectoderm and primitive streak.",
+        "To identify its regulators, we combined genome-wide CRISPRi screening, Perturb-seq, and mechanistic studies during human pluripotent stem cell differentiation."
       ],
       "summary_kind": "abstract"
     },
     {
-      "title": "Nanoscale visualization of ribonucleoprotein condensates with RNA ultrastructure expansion microscopy",
-      "authors": "Mukhopadhyay, J., Hazra Dutta, P., Bhowmik, S., Patra, P., Bose, M.",
+      "title": "De novo designed protein binders for programmable control of biomolecular condensates",
+      "authors": "Vu, D.-D., Amhaz, S., Lavagna, E., Rakotomalala-lo, E., Aera, V., Plamont, M.-A., Barducci, A., Gueroui, Z., Bonomi, M.",
       "journal": "bioRxiv (preprint)",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.64898/2026.06.02.729447",
-      "doi": "10.64898/2026.06.02.729447",
-      "abstract": "Superresolution imaging of RNAs in their native cellular context is crucial for investigating RNA biology. Here, we develop RNA Ultrastructure Expansion microscopy (RNA U-ExM), an expansion microscopy approach, that retains cellular RNAs and RNP granule condensates. We demonstrate that RNA U-ExM retains the highly ordered core-shell architecture of Neat1 RNA in the paraspeckles, confirming RNA ult",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.18.775121",
+      "doi": "10.64898/2026.12.18.775121",
+      "abstract": "Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization. Here, we demonstrate how de novo designed protein binders can regulate the assembly and composition of synthetic biomolecular condensates in mammalian cells. Using AI-guided protein design and in silico affinity maturation, we generated binders targeting the interac",
       "source": "preprint",
-      "topic": "life-science",
+      "topic": "synthetic",
       "summary_bullets": [
-        "Focus: Nanoscale visualization of ribonucleoprotein condensates with RNA ultrastructure expansion microscopy.",
-        "Superresolution imaging of RNAs in their native cellular context is crucial for investigating RNA biology.",
-        "Here, we develop RNA Ultrastructure Expansion microscopy (RNA U-ExM), an expansion microscopy approach, that retains cellular RNAs and RNP granule condensates."
+        "Focus: De novo designed protein binders for programmable control of biomolecular condensates.",
+        "Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization.",
+        "Here, we demonstrate how de novo designed protein binders can regulate the assembly and composition of synthetic biomolecular condensates in mammalian cells."
       ],
       "summary_kind": "abstract"
     },
     {
-      "title": "Scaling agentic discovery reveals anomalous biological phenomena",
-      "authors": "Yoon, P. H., Kallenbach, J., Peng, T., Molina, R. S., Chai, C., Chen, A., Lorenz, A., Athukoralage, J. S., Yin, P., Blum, J. A., Doughty, B. R., Richman, E. B., Moss, E. L., Maeder, M. L., Hsu, J., Grue, K., Rizvi, A., Kauderer-Abrams, E., Durrant, M. G., Perry, N. T.",
+      "title": "CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration",
+      "authors": "Malki, H., Portal, C., Clavien, A., Cornebois, M., Degardin, J., Dalkara, D., Pulman, J.",
       "journal": "bioRxiv (preprint)",
-      "date": "2026-12-18",
-      "url": "https://doi.org/10.64898/2026.12.17.774882",
-      "doi": "10.64898/2026.12.17.774882",
-      "abstract": "Public biological datasets are a valuable resource for discovery, but their growth has outpaced the expert judgment needed to interpret them. Here, we show that AI agents can exercise this judgment to uncover new biology at scale. Exploring genomes, transcriptomes, proteomes, and protein structures, Claude agents recorded millions of research leads. We curated the most compelling as conjectures an",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.18.774786",
+      "doi": "10.64898/2026.12.18.774786",
+      "abstract": "PURPOSE. RHO-associated autosomal dominant retinitis pigmentosa (adRP) causes progressive photoreceptor degeneration leading to blindness. CRISPR/Cas9-mediated inactivation of the mutant RHO allele is a promising therapeutic approach, but the diversity of RHO mutations makes allele-specific editing impractical at scale. Mutation-independent strategies, combining ablation of both alleles with suppl",
       "source": "preprint",
-      "topic": "life-science",
+      "topic": "synthetic",
       "summary_bullets": [
-        "Focus: Scaling agentic discovery reveals anomalous biological phenomena.",
-        "Public biological datasets are a valuable resource for discovery, but their growth has outpaced the expert judgment needed to interpret them.",
-        "Here, we show that AI agents can exercise this judgment to uncover new biology at scale."
+        "Focus: CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration.",
+        "RHO-associated autosomal dominant retinitis pigmentosa (adRP) causes progressive photoreceptor degeneration leading to blindness.",
+        "CRISPR/Cas9-mediated inactivation of the mutant RHO allele is a promising therapeutic approach, but the diversity of RHO mutations makes allele-specific editing impractical at scale."
       ],
       "summary_kind": "abstract"
     },
     {
-      "title": "Mitochondria support resident cardiac macrophage homeostasis and modulate susceptibility to doxorubicin injury",
-      "authors": "Sancho, D., MOYA-RUIZ, E., Galan, M., Nunez, V., Martinez-Cano, S., Rodriguez-Silvestre, P., Mananes, D., Fernandez-Lopez, I., Sicilia, J., Pascual El Bobakry, S., Figuera-Belmonte, P., Orihuela Martinez-Costa, L., Alcaide-Aldeano, A., Wculek, S. K., Robles-Vera, I.",
+      "title": "Chromosomal instability and genomic evolution in gastrointestinal stromal tumors",
+      "authors": "Gomez-Peregrina, D., Aguirre-Carrillo, J. A., Arbones, M., Sobczuk, P., Guscott, M. A., Kremlyakova, Y., Conchillo, L., Romandini, D., Rosell, J., Garcia-Valverde, A., Bauer, S., Colombo, C., Dufresne, A., Rutkowski, P., Schoffski, P., Boye, K., Gut, M., Parra, G., Morgan, C. C., Valverde, C., Castro-Boix, S., Landolfi, S., Mayor-Ruiz, C., Stephan-Otto Attolini, C., Fletcher, J. A., Martinez-Jimenez, F., Cortes-Ciriano, I., Espejo Valle-Inclan, J., Pillay, N., McClelland, S. E., Serrano, C.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.17.774758",
+      "doi": "10.64898/2026.12.17.774758",
+      "abstract": "Chromosomal instability (CIN) fuels cancer evolution, but its role in oncogene-driven tumors with relatively simple genomes remains poorly understood. Gastrointestinal stromal tumor (GIST) is defined by KIT or PDGFRA dependency, low mutational burden and relatively simple karyotypes. In a clinically annotated multi-omic cohort of 148 biopsies spanning the entire spectrum of GIST clinical evolution",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: Chromosomal instability and genomic evolution in gastrointestinal stromal tumors.",
+        "Chromosomal instability (CIN) fuels cancer evolution, but its role in oncogene-driven tumors with relatively simple genomes remains poorly understood.",
+        "Gastrointestinal stromal tumor (GIST) is defined by KIT or PDGFRA dependency, low mutational burden and relatively simple karyotypes."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Growth-limited leader-follower evolutionary games reveal regime-dependent treatment trade-offs",
+      "authors": "Rauf, S., Zhang, B., Robinson, I. E., Mouw, J. K., Marcus, A. I., Jiang, Y.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.18.775189",
+      "doi": "10.64898/2026.12.18.775189",
+      "abstract": "Collective invasion in solid tumors frequently relies on synergistic interactions between phenotypically distinct leader and follower subpopulations. However, the influence of such subtype interactions on tumor growth, metastatic potential and treatment response is poorly understood. Here, we develop a two-phenotype evolutionary game framework in which the growth of leaders and followers is govern",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: Growth-limited leader-follower evolutionary games reveal regime-dependent treatment trade-offs.",
+        "Collective invasion in solid tumors frequently relies on synergistic interactions between phenotypically distinct leader and follower subpopulations.",
+        "However, the influence of such subtype interactions on tumor growth, metastatic potential and treatment response is poorly understood."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses",
+      "authors": "Sasidharan, S., Sokhanran, P., Hsueh, S. C. C., Garg, P., Tokuriki, N., Plotkin, S. S.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.17.774659",
+      "doi": "10.64898/2026.12.17.774659",
+      "abstract": "The ongoing emergence of new viral strains underscores the need for pandemic preparedness and prevention. However, current SARS-CoV-2 vaccines generate immune responses largely toward immunodominant yet variable spike regions, limiting cross-variant breadth and allowing for antigenic escape. An alternative strategy is to redirect immune responses toward conserved, functionally important spike regi",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses.",
+        "The ongoing emergence of new viral strains underscores the need for pandemic preparedness and prevention.",
+        "However, current SARS-CoV-2 vaccines generate immune responses largely toward immunodominant yet variable spike regions, limiting cross-variant breadth and allowing for antigenic escape."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Macrophage-fibroblast oncofetal hubs shape an immunosuppressive microenvironment in high-risk neuroblastoma",
+      "authors": "Villar, J., De la Calle FABREGAT, C., ELSHAER, F., GARDET, M., MOREIRA, M., Li, Z., MADRANGE, L., GONCALVES, L., MAISONNEUVE, L., CORNUOT, C., KLOECKNER, B., MARTIN, F., MULDER, K., PIRE, A., GUERIN, F., MUSSINI, C., Berrebi, D., SILVIN, A., KHNEISSER, P., Chan, J. K., VALTEAU, D., BERLANGA, P., MINARD, V., PASQUALINI, C., GINHOUX, F.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.16.774533",
+      "doi": "10.64898/2026.12.16.774533",
+      "abstract": "Neuroblastoma is an embryonal pediatric malignancy characterized by marked clinical heterogeneity and an immunologically cold tumor microenvironment. Although macrophages and cancer-associated fibroblasts (CAFs) have been implicated in disease progression, the cellular and molecular interactions underlying their organization remain poorly understood. Here, we integrate single-cell RNA sequencing, ",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: Macrophage-fibroblast oncofetal hubs shape an immunosuppressive microenvironment in high-risk neuroblastoma.",
+        "Neuroblastoma is an embryonal pediatric malignancy characterized by marked clinical heterogeneity and an immunologically cold tumor microenvironment.",
+        "Although macrophages and cancer-associated fibroblasts (CAFs) have been implicated in disease progression, the cellular and molecular interactions underlying their organization remain poorly understood."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Integrative transcriptomic and microRNA analysis of a conserved host ER stress module in Zika and dengue virus infection",
+      "authors": "Dutta, S., Solanki, J., Sardar, S., Tiwari, A., Mishra, D., Lee, S.-G.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.15.774074",
+      "doi": "10.64898/2026.12.15.774074",
+      "abstract": "Conserved host responses to Zika virus (ZIKV) and dengue virus (DENV) may inform host-target prioritization, yet cross-virus reproducibility and upstream regulation remain uncertain. We reanalyzed virus-inclusive single-cell RNA sequencing and three bulk RNA-seq series (40 libraries; six infection contrasts) spanning neural progenitor, hepatic-lineage, and immune contexts. A four-tier framework as",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: Integrative transcriptomic and microRNA analysis of a conserved host ER stress module in Zika and dengue virus infection.",
+        "Conserved host responses to Zika virus (ZIKV) and dengue virus (DENV) may inform host-target prioritization, yet cross-virus reproducibility and upstream regulation remain uncertain.",
+        "We reanalyzed virus-inclusive single-cell RNA sequencing and three bulk RNA-seq series (40 libraries."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "CORE-QTL: A Statistical Framework for Single-cell Co-expression QTL Mapping",
+      "authors": "Liu, Y., Zhang, J., Su, C.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.64898/2026.12.18.775034",
+      "doi": "10.64898/2026.12.18.775034",
+      "abstract": "Increasing evidence suggests that genetic variants identified through genome-wide association studies (GWAS) influence disease risk by altering gene networks in specific cell types. Single-cell RNA-seq (scRNA-seq) enables co-expression quantitative trait loci (co-eQTL) analysis to identify such effects, but these analyses are challenged by the high technical noise, strong within-individual correla",
+      "source": "preprint",
+      "topic": "focus",
+      "summary_bullets": [
+        "Focus: CORE-QTL: A Statistical Framework for Single-cell Co-expression QTL Mapping.",
+        "Increasing evidence suggests that genetic variants identified through genome-wide association studies (GWAS) influence disease risk by altering gene networks in specific cell types.",
+        "Single-cell RNA-seq (scRNA-seq) enables co-expression quantitative trait loci (co-eQTL) analysis to identify such effects, but these analyses are challenged by the high technical noise, strong within-individual correla."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Geometric Analysis Reveals Collagen Reticularity as a Prognostic Biomarker in Recurrent and/or Metastatic Head and Neck Squamous Cell Carcinoma",
+      "authors": "Bouilhol, E., Sudaka, A., Jayousi, F., Jimenez, M., Tabone-Eglinger, S., Bieche, I., Cabarrou, B., Filleron, T., Lamy, C., Monard, L., Anjuere, F., Hueber, A.-O., Le Tourneau, C., Even, C., Blanc-Feraud, L., Descombes, X., Van Obberghen-Schilling, E.",
       "journal": "bioRxiv (preprint)",
       "date": "2026-12-18",
-      "url": "https://doi.org/10.64898/2026.12.11.773451",
-      "doi": "10.64898/2026.12.11.773451",
-      "abstract": "Anthracyclines can cause clinically relevant cardiac injury, yet the contribution and metabolic requirements of resident cardiac macrophages remain incompletely defined. Here, we investigated the impact of oxidative phosphorylation (OXPHOS) metabolism in cardiac macrophages using a mouse model of mitochondrial transcription factor A (Tfam) deletion in the Cx3cr1 lineage. Tfam deletion reduced mito",
+      "url": "https://doi.org/10.64898/2026.12.11.773183",
+      "doi": "10.64898/2026.12.11.773183",
+      "abstract": "Fibrillar collagens are major structural components of the tumor extracellular matrix, yet their spatial organization remains underexploited as a source of clinically relevant biomarkers. We developed ECMQuant, a computational framework combining stain separation, collagen segmentation, deep learning, and quantitative morphological analysis to characterize stromal collagen architecture from routin",
       "source": "preprint",
-      "topic": "life-science",
+      "topic": "spatial",
       "summary_bullets": [
-        "Focus: Mitochondria support resident cardiac macrophage homeostasis and modulate susceptibility to doxorubicin injury.",
-        "Anthracyclines can cause clinically relevant cardiac injury, yet the contribution and metabolic requirements of resident cardiac macrophages remain incompletely defined.",
-        "Here, we investigated the impact of oxidative phosphorylation (OXPHOS) metabolism in cardiac macrophages using a mouse model of mitochondrial transcription factor A (Tfam) deletion in the Cx3cr1 lineage."
+        "Focus: Geometric Analysis Reveals Collagen Reticularity as a Prognostic Biomarker in Recurrent and/or Metastatic Head and Neck Squamous Cell Carcinoma.",
+        "Fibrillar collagens are major structural components of the tumor extracellular matrix, yet their spatial organization remains underexploited as a source of clinically relevant biomarkers.",
+        "We developed ECMQuant, a computational framework combining stain separation, collagen segmentation, deep learning, and quantitative morphological analysis to characterize stromal collagen architecture from routin."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Spatial and temporal heterogeneity of NAD(P)H in live intestinal organoids",
+      "authors": "Zhou, H., Okkelman, I. A., Lei, L., De Kinder, A., Vereecke, L., Lambrecht, B. N., Jalink, K., Dmitriev, R. I.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.11.25.769250",
+      "doi": "10.64898/2026.11.25.769250",
+      "abstract": "Cell-specific metabolic states support energy production, overall tissue function and architecture. However, conventionally used bulk metabolic flux assays provide only average readouts across the cell populations, whereas fixed-sample and destructive spatial analysis methods result in endpoint. NAD(P)H fluorescence lifetime imaging microscopy (FLIM) enables for label-free, spatially resolved imag",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: Spatial and temporal heterogeneity of NAD(P)H in live intestinal organoids.",
+        "Cell-specific metabolic states support energy production, overall tissue function and architecture.",
+        "However, conventionally used bulk metabolic flux assays provide only average readouts across the cell populations, whereas fixed-sample and destructive spatial analysis methods result in endpoint."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Distinct and cooperative roles of host and tumor OPN/SPP1 in colorectal cancer liver metastasis",
+      "authors": "Czabala, P., Zhao, Y., Klement, J. D., Redd, P. S., Poschel, D., Carver, K., Fick, K., Tiamiyu, Z., Yu, F., Yang, D., Zoccheddu, M., Schoenlein, P., Waller, J., Singh, N., Shi, H., Liu, K.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.02.19.706899",
+      "doi": "10.64898/2026.02.19.706899",
+      "abstract": "Osteopontin (OPN/SPP1) is implicated in colorectal cancer liver metastasis (CRCLM), yet the contributions of host- and tumor-derived OPN are unresolved. Here we combine a 2x2 genetic model deleting Spp1 in tumor and host with subcellular-resolution spatial transcriptomics. Tumor-derived OPN sustains proliferation in a predominantly autocrine manner, while host-derived OPN licenses monocyte-to-macr",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: Distinct and cooperative roles of host and tumor OPN/SPP1 in colorectal cancer liver metastasis.",
+        "Osteopontin (OPN/SPP1) is implicated in colorectal cancer liver metastasis (CRCLM), yet the contributions of host- and tumor-derived OPN are unresolved.",
+        "Here we combine a 2x2 genetic model deleting Spp1 in tumor and host with subcellular-resolution spatial transcriptomics."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+      "authors": "Jayakumar, R., Panwar, P., Yang, J. Y. H., Ghazanfar, S.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.03.26.714643",
+      "doi": "10.64898/2026.03.26.714643",
+      "abstract": "Cell-cell interaction (CCI) underlies several fundamental biological processes, including development, homeostasis and disease progression. Subcellular spatial transcriptomics (sST) provides an opportunity to examine whether CCI-associated signals show compartment-specific patterns within cells. Assessing CCI at subcellular level can help us gain insights into the distinct pathway activation and s",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data.",
+        "Cell-cell interaction (CCI) underlies several fundamental biological processes, including development, homeostasis and disease progression.",
+        "Subcellular spatial transcriptomics (sST) provides an opportunity to examine whether CCI-associated signals show compartment-specific patterns within cells."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?",
+      "authors": "Vert, J.-P.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.11.773232",
+      "doi": "10.64898/2026.12.11.773232",
+      "abstract": "Spatial transcriptomics (ST) measurements are routinely used as the ground truth for benchmarking methods that predict gene expression from histology. Yet each measurement is itself a noisy, low-count sample of the true expression, so a prediction may in principle be closer to the truth than the measurement it is compared with. We show that, when prediction and measurement errors are independent g",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?.",
+        "Spatial transcriptomics (ST) measurements are routinely used as the ground truth for benchmarking methods that predict gene expression from histology.",
+        "Yet each measurement is itself a noisy, low-count sample of the true expression, so a prediction may in principle be closer to the truth than the measurement it…"
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "CoSR complements expression maps with local spatial-change estimates in spatial transcriptomics",
+      "authors": "Huang, S., Nie, P., Zhou, S.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.09.772460",
+      "doi": "10.64898/2026.12.09.772460",
+      "abstract": "Spatial transcriptomic maps show where genes and gene programs have elevated expression levels, but do not directly measure how expression changes across neighboring tissue locations. We introduce coordinate-associated spatial rate (CoSR), a local vector estimated from expression-derived scores and tissue coordinates by geographically weighted regression. Its magnitude and direction describe the s",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: CoSR complements expression maps with local spatial-change estimates in spatial transcriptomics.",
+        "Spatial transcriptomic maps show where genes and gene programs have elevated expression levels, but do not directly measure how expression changes across neighboring tissue locations.",
+        "We introduce coordinate-associated spatial rate (CoSR), a local vector estimated from expression-derived scores and tissue coordinates by geographically weighted regression."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Physiological state-dependent spatial organization of Rho in Escherichia coli",
+      "authors": "Behera, A., Sen, R.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.18.775077",
+      "doi": "10.64898/2026.12.18.775077",
+      "abstract": "Rho is an essential bacterial ATP-dependent RNA helicase that terminates transcription and contributes to transcriptional quality control and genome stability. Although these functions depend on access to RNA, how Rho is spatially organized within bacterial cells and whether its distribution responds to physiological changes remain poorly understood. Here, we investigate the intracellular distribu",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: Physiological state-dependent spatial organization of Rho in Escherichia coli.",
+        "Rho is an essential bacterial ATP-dependent RNA helicase that terminates transcription and contributes to transcriptional quality control and genome stability.",
+        "Although these functions depend on access to RNA, how Rho is spatially organized within bacterial cells and whether its distribution responds to physiological changes remain poorly understood."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "De novo design and potentiation of anti-CRISPRs across the hypercompact Cas12f family",
+      "authors": "Kim, D.-W., Ma, C.-H., Guan, K., Handojo, M. L., Chang, D. H., Erwin, K. L., Zhang, H., Carneiro, P., Taylor, D. W., Wilke, C. O., Ellington, A. D., Finkelstein, I. J.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.17.774871",
+      "doi": "10.64898/2026.12.17.774871",
+      "abstract": "Cas12f nucleases, the smallest class 2 effectors, are increasingly used where delivery payload is constrained, yet no Cas12f off-switch has been reported. Here we develop a workflow for de novo design and avidity-based improvement of synthetic anti-CRISPRs (SynAcrs). Using BindCraft, we generate binders against the dimerization interface of three Cas12f orthologs from distinct clades and screen th",
+      "source": "preprint",
+      "topic": "synthetic",
+      "summary_bullets": [
+        "Focus: De novo design and potentiation of anti-CRISPRs across the hypercompact Cas12f family.",
+        "Cas12f nucleases, the smallest class 2 effectors, are increasingly used where delivery payload is constrained, yet no Cas12f off-switch has been reported.",
+        "Here we develop a workflow for de novo design and avidity-based improvement of synthetic anti-CRISPRs (SynAcrs)."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Robust assembly of plant plastomes in yeast for synthetic biology",
+      "authors": "Meaney, J. S., Walker, E. J. L., Lefevre-Morand, R. Y. L., Nasrollahi, V., Tahir, M. S., Robertson, W. E., Pfotenhauer, A. C., Lenaghan, S. C., Karas, B. J.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.64898/2026.12.16.774653",
+      "doi": "10.64898/2026.12.16.774653",
+      "abstract": "Synthetic plastomes represent an emerging frontier in plant engineering, offering the potential to redesign chloroplast function and introduce complex, coordinated genetic modifications with applications in biotechnology, agriculture, and environmental sustainability. However, extensive manipulation of plastid genomes remains a significant technical challenge. Here, we evaluated strategies for ass",
+      "source": "preprint",
+      "topic": "synthetic",
+      "summary_bullets": [
+        "Focus: Robust assembly of plant plastomes in yeast for synthetic biology.",
+        "Synthetic plastomes represent an emerging frontier in plant engineering, offering the potential to redesign chloroplast function and introduce complex, coordinated genetic modifications with applications in biotechnology, agriculture, and…",
+        "However, extensive manipulation of plastid genomes remains a significant technical challenge."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+      "authors": "Cotton J, Reche-Perez FJ, Zhou B, Trompak O, Krueger MA, Trautwein NF, Kuehn A, Schütte SA, Macedo J, Maurer A, Mattern S, Fuchs K, Wäschle A, Gückel B, Wolter K, Ehrlichmann W, Kienzle GJ, Nies AT, Gonzalez-Menendez I, Quintanilla-Martinez L, Lauer UM, Schwab M, Singer S, Reischl G, la Fougère C, Schwenck J, Zender L, Pichler BJ.",
+      "journal": "Cell",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.032",
+      "doi": "10.1016/j.cell.2026.11.032",
+      "abstract": "The role of senescence in cancer pathogenesis and therapy is complex. While the senescence-associated cell-cycle arrest counteracts tumor progression, the long-term prognosis of tumor diseases is limited by therapy-induced intratumoral accumulation of secretory-active senescent cells, which can modulate the tumor microenvironment and suppress anti-tumor immune responses. Senotherapeutics are under",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "cell",
+      "topic": "focus",
+      "flagship": true,
+      "summary_bullets": [
+        "Focus: First-in-class positron emission tomography tracer for in vivo imaging of senescence.",
+        "The role of senescence in cancer pathogenesis and therapy is complex.",
+        "While the senescence-associated cell-cycle arrest counteracts tumor progression, the long-term prognosis of tumor diseases is limited by therapy-induced intratumoral accumulation of secretory-active senescent cells, which can modulate the…"
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation",
+      "authors": "Tjahjono N, Min JY, Chouinard JA, Mendonça PRF, Jin Y, Farrants H, Okada D, Oswell CS, Inagaki H, Schreiter ER, Corder G, Lavis LD, Andreoni A, Isacoff EY, Tian L.",
+      "journal": "Cell",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.033",
+      "doi": "10.1016/j.cell.2026.11.033",
+      "abstract": "Neural computation relies on the integration of neurotransmitters, neuromodulators, and intracellular signal transduction. However, the direct measurement of these interactions has been limited by spectral overlap among existing tools. Here, we introduce iHaloGluSnFR, a family of chemigenetic glutamate sensors, permitting multiplexed optical measurement of excitatory neurotransmission alongside ot",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "cell",
+      "topic": "life-science",
+      "flagship": true,
+      "summary_bullets": [
+        "Focus: Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation.",
+        "Neural computation relies on the integration of neurotransmitters, neuromodulators, and intracellular signal transduction.",
+        "However, the direct measurement of these interactions has been limited by spectral overlap among existing tools."
       ],
       "summary_kind": "abstract"
     },
@@ -419,6 +852,23 @@
         "Focus: Spatial multi-omics reveals a spatial-temporal maturation model of cancer nests and stratifies clinical outcomes in triple-negative breast cancer.",
         "Background: Triple-negative breast cancer (TNBC) shows spatial and molecular heterogeneity.",
         "Conventional clinical staging fails to capture micro-architectural heterogeneity, and the mechanisms underlying the frequent divergence between pathological complete response (pCR) and disease-free survival (DFS) remain unclear."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Spatially-Organized Adaptive Immune Niches in Granulomas Dictate Local Defense and Correlate with Disease Severity in Tuberculosis Patients",
+      "authors": "Qi, F., Cao, Y., Yang, Q., Wang, H., Huang, R., Qiao, K., Liao, M., Cheng, Z., Zhang, W., Ren, T., Luo, G., Zhao, J., Boraschi, D., Neto, L. M. M., Yang, Y., Yan, B., Zhang, Z.",
+      "journal": "bioRxiv (preprint)",
+      "date": "2026-12-17",
+      "url": "https://doi.org/10.64898/2026.11.16.766905",
+      "doi": "10.64898/2026.11.16.766905",
+      "abstract": "The cellular composition and spatial organization of immune responses within tuberculosis (TB) granulomas have been increasingly characterized, yet how these spatially organized immune cell populations coordinate local adaptive immunity remains largely unknown. Here, we integrated single-cell multi-omics, spatial transcriptomics, and immune receptor profiling to construct a comprehensive spatial a",
+      "source": "preprint",
+      "topic": "spatial",
+      "summary_bullets": [
+        "Focus: Spatially-Organized Adaptive Immune Niches in Granulomas Dictate Local Defense and Correlate with Disease Severity in Tuberculosis Patients.",
+        "The cellular composition and spatial organization of immune responses within tuberculosis (TB) granulomas have been increasingly characterized, yet how these spatially organized immune cell populations coordinate local adaptive…",
+        "Here, we integrated single-cell multi-omics, spatial transcriptomics, and immune receptor profiling to construct a comprehensive spatial a."
       ],
       "summary_kind": "abstract"
     },
@@ -491,30 +941,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Spatially-Organized Adaptive Immune Niches in Granulomas Dictate Local Defense and Correlate with Disease Severity in Tuberculosis Patients",
-      "authors": "Qi, F., Cao, Y., Yang, Q., Wang, H., Huang, R., Qiao, K., Liao, M., Cheng, Z., Zhang, W., Ren, T., Luo, G., Zhao, J., Boraschi, D., Neto, L. M. M., Yang, Y., Yan, B., Zhang, Z.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.11.16.766905",
-      "doi": "10.64898/2026.11.16.766905",
-      "abstract": "The cellular composition and spatial organization of immune responses within tuberculosis (TB) granulomas have been increasingly characterized, yet how these spatially organized immune cell populations coordinate local adaptive immunity remains largely unknown. Here, we integrated single-cell multi-omics, spatial transcriptomics, and immune receptor profiling to construct a comprehensive spatial a",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: Spatially-Organized Adaptive Immune Niches in Granulomas Dictate Local Defense and Correlate with Disease Severity in Tuberculosis Patients.",
-        "The cellular composition and spatial organization of immune responses within tuberculosis (TB) granulomas have been increasingly characterized, yet how these spatially organized immune cell populations coordinate local adaptive…",
-        "Here, we integrated single-cell multi-omics, spatial transcriptomics, and immune receptor profiling to construct a comprehensive spatial a."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense. ",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
       "authors": "An J, Zhang J, Chihara K, Isayama Y, Hiraoka S, Sugaya M, Sumida T, Kiga K, Kato K.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.aej0732",
       "doi": "10.1126/science.aej0732",
-      "abstract": "Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. In this study, we identify a previously uncharacterized type III-E pathway in which the Cas7-11:Csx29 complex from a Desulfobacteraceae bacterium cleaves the CRISPR-associated hemolysin-like protein CahL in a target-RNA-dependent manner. Cryo-",
+      "abstract": "Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. In this study, we identify a previously uncharacterized type III-E pathway in which the Cas7-11:Csx29 complex from a <i>Desulfobacteraceae</i> bacterium cleaves the CRISPR-associated hemolysin-like protein CahL in a target-RNA-dependent manner",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -528,92 +961,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion",
-      "authors": "Gabrielli, J., Esposito, M., Briliute, J., Burrell, M., Thom, G., Kontoravdi, C., Ceroni, F.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.1101/2025.11.20.689577",
-      "doi": "10.1101/2025.11.20.689577",
-      "abstract": "While secretion plays a key role in the diverse applications of cell engineering, to date only a handful of mammalian signal peptides have been characterised in depth and systematic efforts to build novel variants remain sporadic. We present STAMPS (Signal peptide Transformer for Augmenting Mammalian Protein Secretion), a generative, autoregressive transformer fine-tuned on ~6,000 mammalian signal",
-      "source": "preprint",
-      "topic": "synthetic",
-      "summary_bullets": [
-        "Focus: STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion.",
-        "While secretion plays a key role in the diverse applications of cell engineering, to date only a handful of mammalian signal peptides have been characterised in depth and…",
-        "We present STAMPS (Signal peptide Transformer for Augmenting Mammalian Protein Secretion), a generative, autoregressive transformer fine-tuned on ~6,000 mammalian signal."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Structural and functional insight into how the RNA aptamer Nap1 activates transcription of NagR-controlled gene expression",
-      "authors": "Maurer, L., Makarova, M. O., Wang, T., Muller, Y., Suess, B., Schweden, J., Weiler, S., Egerer-Sieber, C., Duchardt-Ferner, E., Wohnert, J., Rief, M., Walbrun, A., Urbanek, A., Massola, M., Hamm, A., Reichardt, L., Vockenhuber, M.-P.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.12.16.774481",
-      "doi": "10.64898/2026.12.16.774481",
-      "abstract": "RNA aptamers targeting bacterial repressor proteins are promising tools in synthetic biology by adding a new layer to established protein-based gene regulation. In the present study, we selected an RNA aptamer binding the transcriptional repressor and GntR/HutC family member NagR from Bacillus subtilis by a combination of in vitro selection and in vivo screening. A detailed structural and function",
-      "source": "preprint",
-      "topic": "synthetic",
-      "summary_bullets": [
-        "Focus: Structural and functional insight into how the RNA aptamer Nap1 activates transcription of NagR-controlled gene expression.",
-        "RNA aptamers targeting bacterial repressor proteins are promising tools in synthetic biology by adding a new layer to established protein-based gene regulation.",
-        "In the present study, we selected an RNA aptamer binding the transcriptional repressor and GntR/HutC family member NagR from Bacillus subtilis by a combination of in vitro selection…"
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly",
-      "authors": "Barreto, J. A., de Bem, L. S., de Souza, S. F. D., Jacobus, A. P., Gross, J.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.12.15.774374",
-      "doi": "10.64898/2026.12.15.774374",
-      "abstract": "CRISPR/Cas9 technologies have transformed synthetic biology in Saccharomyces cerevisiae, yet many genome-editing workflows remain constrained by the need to pre-clone functional components in Escherichia coli. Here, we present EasyGuide 4, a next-generation vector platform that unifies diverse CRISPR applications via in vivo assembly of gRNA and DNA donor cassettes from PCR amplicons in yeast. The",
-      "source": "preprint",
-      "topic": "synthetic",
-      "summary_bullets": [
-        "Focus: EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly.",
-        "CRISPR/Cas9 technologies have transformed synthetic biology in Saccharomyces cerevisiae, yet many genome-editing workflows remain constrained by the need to pre-clone functional components in Escherichia coli.",
-        "Here, we present EasyGuide 4, a next-generation vector platform that unifies diverse CRISPR applications via in vivo assembly of gRNA and DNA donor cassettes from PCR amplicons in…"
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Metagenomic Cas9 mining and accessible Nanopore PAM profiling identify a divergent NGG-PAM effector",
-      "authors": "Genel, I., Suren, C., Kurt, I. C.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.11.04.764188",
-      "doi": "10.64898/2026.11.04.764188",
-      "abstract": "Metagenomes hold a vast, unexplored reservoir of CRISPR-Cas9 genome editors, but turning a sequence into a tool requires resolving its guide RNA and measuring its protospacer adjacent motif (PAM), a step that has depended on specialized sequencing infrastructure. We mined 620,185 metagenome-assembled genomes and human microbiome reads and resolved 7,159 Cas9 systems with stringently filtered, pred",
-      "source": "preprint",
-      "topic": "synthetic",
-      "summary_bullets": [
-        "Focus: Metagenomic Cas9 mining and accessible Nanopore PAM profiling identify a divergent NGG-PAM effector.",
-        "Metagenomes hold a vast, unexplored reservoir of CRISPR-Cas9 genome editors, but turning a sequence into a tool requires resolving its guide RNA and measuring its protospacer adjacent motif…",
-        "We mined 620,185 metagenome-assembled genomes and human microbiome reads and resolved 7,159 Cas9 systems with stringently filtered, pred."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Multiomic Perturb-seq with enhanced nuclear gRNA capture in mouse cortex",
-      "authors": "Zheng, X., Li, J., Kim, K., Simmons, S. K., Zhao, Z., Tastemel, M., Huynh, N., Qiu, H., Ye, J., White, C. M., Levin, J. Z., Jin, X.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.03.15.711739",
-      "doi": "10.64898/2026.03.15.711739",
-      "abstract": "In vivo CRISPR screening with joint transcriptomic and chromatin readouts has been limited by insufficient recovery of gRNAs from nuclei. We develop in vivo multiomic Perturb-seq, combining nuclear transcript anchoring with gRNA-specific capture and amplification to enable high-fidelity, high-recovery gRNA assignment and perturbation-resolved, single-nucleus RNA- and ATAC-seq. Application to 16 ne",
-      "source": "preprint",
-      "topic": "synthetic",
-      "summary_bullets": [
-        "Focus: Multiomic Perturb-seq with enhanced nuclear gRNA capture in mouse cortex.",
-        "In vivo CRISPR screening with joint transcriptomic and chromatin readouts has been limited by insufficient recovery of gRNAs from nuclei.",
-        "We develop in vivo multiomic Perturb-seq, combining nuclear transcript anchoring with gRNA-specific capture and amplification to enable high-fidelity, high-recovery gRNA assignment and perturbation-resolved, single-nucleus RNA- and ATAC-seq."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Holding the shape-shifter. ",
+      "title": "Holding the shape-shifter",
       "authors": "Rubin MA.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -633,7 +981,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD. ",
+      "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
       "authors": "Han T, Sun Z, Lange M, Cho YZ, Mcgillivray P, Büttner M, Kastan NR, Nandakumar S, Zhao H, Salataj E, Oak S, Fong L, Kang W, Fan N, Mazzoni F, Patel RA, Zhao J, Salsabeel N, Kaur H, Mao N, Chang Q, Rosiek E, Chan E, Tipping M, Schultz N, Hamard PJ, DeStanchina E, Chen Z, Haffner MC, Pe'er D, Koche R, Hudspeth AJ, Sawyers CL.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -653,7 +1001,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Protecting patient privacy in clinical foundation models. ",
+      "title": "Protecting patient privacy in clinical foundation models",
       "authors": "Tonekaboni S, Stempfle L, Ronaghi S, Coupette C, Cohen IG, Alsentzer E, Ghassemi M.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -673,7 +1021,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Rise of the AI zombies. ",
+      "title": "Rise of the AI zombies",
       "authors": "Block N.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -693,7 +1041,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "AI finds hundreds of papers with purported 'data' from random number generators. ",
+      "title": "AI finds hundreds of papers with purported 'data' from random number generators",
       "authors": "Cho A.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -713,7 +1061,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators. ",
+      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
       "authors": "Foti A, Hurwitz R, Textoris-Taube K, Milek M, Pickrum A, Castellaw A, Kim HJ, Chandrasekaran R, Becker S, Mithu VS, Krueger R, von Bernuth H, Mülleder M, Biswas A, Fahjen P, Winkler M, Abed UA, Humme D, Thee S, Prasse A, Seeliger B, Pape T, Casteleyn V, von Wedel D, Krishnamoorthy G, Witzenrath M, Willers M, Viemann D, Beule D, Griesinger C, Ralser M, Torres VJ, Zychlinsky A.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -733,13 +1081,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis. ",
+      "title": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis",
       "authors": "Xiao Y, Shi DD, Guo L, Neumann E, Fernández EC, Spiteri M, Levitt MM, Kaphle P, Shipman T, Puliyappadamba VT, Chen Z, Li H, Li B, Wu SA, Cai F, Jambardi S, Chaffee RJ, Huang J, Ramirez DMO, Zacharias LG, Lin MD, Tsai AC, Chen T, Savani MR, Sun H, Wansapura J, Mathews TP, Mishra P, Kim YJ, Raj P, Richardson TE, Xu J, Mack SC, Rahme GJ, Bernstein BE, DeBerardinis RJ, Drummond KJ, Whittle JR, Best SA, Freytag S, Tirosh I, Suvà ML, Xu L, Abdullah KG, McBrayer SK.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.aeb4238",
       "doi": "10.1126/science.aeb4238",
-      "abstract": "Isocitrate dehydrogenase (IDH) mutations arise early in gliomas and are associated with a defined neurodevelopmental cancer cell hierarchy. However, how mutant IDH contributes to this hierarchy and whether this interaction promotes gliomagenesis remain unclear. We captured the dynamics of Idh-mutant glioma initiation in engineered mice through time-resolved, single-cell genomics. Mutant Idh activa",
+      "abstract": "Isocitrate dehydrogenase (<i>IDH</i>) mutations arise early in gliomas and are associated with a defined neurodevelopmental cancer cell hierarchy. However, how mutant IDH contributes to this hierarchy and whether this interaction promotes gliomagenesis remain unclear. We captured the dynamics of Idh-mutant glioma initiation in engineered mice through time-resolved, single-cell genomics. Mutant Idh",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -753,177 +1101,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Reconstructing clone-resolved transcriptional programs from bulk tumor sequencing",
-      "authors": "Lai, J., Yang, Y., Liu, Y., Balan, A., Noller, K., Nagendra, P., Kagohara, L. T., Fertig, E. J., Wood, L. D., Karchin, R.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.01.15.699695",
-      "doi": "10.64898/2026.01.15.699695",
-      "abstract": "Tumor clones can acquire distinct transcriptional programs, but bulk RNA-seq obscures how those programs change along clonal lineages. PICTographPlus reconstructs clone-resolved transcriptional evolution from paired bulk DNA and RNA sequencing of multiple tumor samples. It deconvolves expression by genetic clone rather than cell type, using DNA-derived clone proportions, and assigns gene-set gains",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: Reconstructing clone-resolved transcriptional programs from bulk tumor sequencing.",
-        "Tumor clones can acquire distinct transcriptional programs, but bulk RNA-seq obscures how those programs change along clonal lineages.",
-        "PICTographPlus reconstructs clone-resolved transcriptional evolution from paired bulk DNA and RNA sequencing of multiple tumor samples."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Plant Strand-seq resolves fine-scale genome structure and reveals genome-wide patterns of sister chromatid exchanges",
-      "authors": "Moxley, D. R., Hanlon, V. C., Elphinstone, C., Gonzalez Segovia, E. G., Castellar Duarte, A., Wang, Y., Chang, D. D., Lansdorp, P. M., Rieseberg, L. H., Todesco, M.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.12.15.774440",
-      "doi": "10.64898/2026.12.15.774440",
-      "abstract": "Strand-seq is a single-cell DNA sequencing approach that generates accurate representations of the genome structure. It has been used to support the construction of several high-quality genome assemblies, including the first human T2T assembly, and provides a genome-wide picture of polymorphic inversions and sister chromatid exchanges (SCEs)--markers of DNA damage that are invisible to most sequen",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: Plant Strand-seq resolves fine-scale genome structure and reveals genome-wide patterns of sister chromatid exchanges.",
-        "Strand-seq is a single-cell DNA sequencing approach that generates accurate representations of the genome structure.",
-        "It has been used to support the construction of several high-quality genome assemblies, including the first human T2T assembly, and provides a genome-wide picture of polymorphic inversions and…"
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "m6A enhances spliceosomal vulnerability and innate immune activation in MYC-driven Triple Negative Breast Cancer",
-      "authors": "Coscujuela Tarrero, L., Garbeglio, G., de Polo, A., Maestri, S., Furlan, M., Pelizzola, M.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.12.16.774198",
-      "doi": "10.64898/2026.12.16.774198",
-      "abstract": "Cancer cells depend heavily on sustained and precise RNA processing, and this dependence becomes a therapeutic vulnerability when splicing is perturbed. Spliceosome-targeted therapies exploit this vulnerability, but their clinical translation has been hampered by toxicity and a narrow therapeutic window tied to the presence of pre-existing spliceosomal mutations. Triple-negative breast cancer repr",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: m6A enhances spliceosomal vulnerability and innate immune activation in MYC-driven Triple Negative Breast Cancer.",
-        "Cancer cells depend heavily on sustained and precise RNA processing, and this dependence becomes a therapeutic vulnerability when splicing is perturbed.",
-        "Spliceosome-targeted therapies exploit this vulnerability, but their clinical translation has been hampered by toxicity and a narrow therapeutic window tied to the presence of pre-existing spliceosomal mutations."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion",
-      "authors": "Nabti, I., Mrad, N., Shubeita, G. T.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.12.11.772805",
-      "doi": "10.64898/2026.12.11.772805",
-      "abstract": "The phosphatidylinositol 3-kinase (PI3K) pathway is frequently hyperactivated in cancer and represents a major therapeutic target. However, PI3K inhibition can paradoxically enhance tumor cell invasion, partly through redistribution of mitochondria toward the cell periphery. The mechanisms linking oncogenic signaling to mitochondrial positioning remain poorly understood. Here, we show that PI3K in",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion.",
-        "The phosphatidylinositol 3-kinase (PI3K) pathway is frequently hyperactivated in cancer and represents a major therapeutic target.",
-        "However, PI3K inhibition can paradoxically enhance tumor cell invasion, partly through redistribution of mitochondria toward the cell periphery."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer",
-      "authors": "Nguyen, H. C. B., Li, L., Karimzadeh, M., Ghanam, J., Wang, J., Al Inaya, Y., Lumaj, G., Hormozdiari, F., Alipanahi, B., Feng, A. L., Richmon, J. D., Deschler, D. G., Varvares, M. A., Faden, D. L., Lin, D. T., Goodarzi, H.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2025.12.20.695703",
-      "doi": "10.64898/2025.12.20.695703",
-      "abstract": "HPV-negative head and neck squamous cell carcinoma (HNSCC) lacks reliable biomarkers for early detection and molecular stratification. We recently described orphan non-coding RNAs (oncRNAs) as a class of cancer-emergent small RNAs that arise from cryptic promoters largely silent in normal tissues. Here, we define the comprehensive landscape of oncRNAs in HNSCC. Using TCGA and CPTAC-3 data, we demo",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer.",
-        "HPV-negative head and neck squamous cell carcinoma (HNSCC) lacks reliable biomarkers for early detection and molecular stratification.",
-        "We recently described orphan non-coding RNAs (oncRNAs) as a class of cancer-emergent small RNAs that arise from cryptic promoters largely silent in normal tissues."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "P2X7R promotes solid tumor growth and immune evasion through PS externalization and macrophage polarization",
-      "authors": "Pulica, R., Aquib, A., Gadiyar, V., Kuzdowicz, V., Lillo Gallardo, M., Birge, R.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.12.15.774148",
-      "doi": "10.64898/2026.12.15.774148",
-      "abstract": "Phosphatidylserine (PS), an anionic phospholipid typically restricted to the inner leaflet of the plasma membrane, becomes externalized on cancer cells in the tumor microenvironment (TME), promoting immune evasion and tumor progression. Previous studies investigating scramblases TMEM16F and Xkr8 on tumor cells implicated both Ca2+- and caspase-mediated mechanisms in tumor PS externalization and im",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: P2X7R promotes solid tumor growth and immune evasion through PS externalization and macrophage polarization.",
-        "Phosphatidylserine (PS), an anionic phospholipid typically restricted to the inner leaflet of the plasma membrane, becomes externalized on cancer cells in the tumor microenvironment (TME), promoting immune evasion…",
-        "Previous studies investigating scramblases TMEM16F and Xkr8 on tumor cells implicated both Ca2+- and caspase-mediated mechanisms in tumor PS externalization and im."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Could Phosphotyrosine-Mutant Desmin be a Metastasis Trigger of Human Pancreatic Cancer?",
-      "authors": "Kendrick, N. C., Darie, C. C., Hoelter, M. C., Koll, A. A.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.1101/2024.10.14.618246",
-      "doi": "10.1101/2024.10.14.618246",
-      "abstract": "Pancreatic ductal adenocarcinoma (PDAC), a deadly cancer with a 5-year survival rate of ~12%, is characterized by mutated KRAS, extensive desmoplasia, and early metastasis. Src, a nonreceptor tyrosine kinase, is associated with PDAC metastasis although its role is unclear. To identify Src substrates we used two orthogonal methods, western blotting (WB) with a phosphotyrosine (pTyr) antibody and ma",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: Could Phosphotyrosine-Mutant Desmin be a Metastasis Trigger of Human Pancreatic Cancer?.",
-        "Pancreatic ductal adenocarcinoma (PDAC), a deadly cancer with a 5-year survival rate of ~12%, is characterized by mutated KRAS, extensive desmoplasia, and early metastasis.",
-        "Src, a nonreceptor tyrosine kinase, is associated with PDAC metastasis although its role is unclear."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "SOX9 upregulation at pre-migratory stages determines invasion/migratory potential in non-malignant and malignant cells",
-      "authors": "Thevarajan, I., Machado, N., Falchetti, M., Osuna, M. F., Sauceda, E., Griffin, C., Kim, B., Briseno, S., Lopez, A. T., Girard, L., Wight-Carter, M., Gao, B., Nadeem, U., Minna, J. D., Lummertz da Rocha, E., Osborne, J. K.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.12.12.773505",
-      "doi": "10.64898/2026.12.12.773505",
-      "abstract": "Cell migration and invasion are required for proper wound-healing, differentiation, and regeneration. Our previous, phenotypic screens for migratory potential in non-malignant and malignant cells revealed that non-malignant cells migrated more robustly than cancer cells from the same tissues, leading us to investigate which gene regulatory programs could be responsible. We found gene signatures as",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: SOX9 upregulation at pre-migratory stages determines invasion/migratory potential in non-malignant and malignant cells.",
-        "Cell migration and invasion are required for proper wound-healing, differentiation, and regeneration.",
-        "Our previous, phenotypic screens for migratory potential in non-malignant and malignant cells revealed that non-malignant cells migrated more robustly than cancer cells from the same tissues, leading us…"
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "dbGIST: A Multi-Omics Resource for Target Exploration and Cross-Dataset Validation in Gastrointestinal Stromal Tumors",
-      "authors": "Sun, Z., Zhao, Q., Li, J.-H., Li, J.-J., Liu, H., Guo, Y.-X., Li, Z., Tang, Y.-D., Yang, F., Liu, X., Peng, S.-F., Mi, W., Zhang, G., Zhang, Z., Yuan, M.-L., Li, G.-H., Wang, Y.-F., Liu, C., Li, S.-L., Yang, J.-H., Fu, Y.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.05.22.727292",
-      "doi": "10.64898/2026.05.22.727292",
-      "abstract": "Gastrointestinal stromal tumors (GISTs) are the most common mesenchymal neoplasms of the gastrointestinal tract, yet GIST-specific omics evidence remains scattered across small cohorts and is not represented as a dedicated disease project in major cancer genomics resources, limiting reproducible target exploration. Here, we present dbGIST (https://www.dbgist.com), a dedicated GIST-focused multi-om",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: dbGIST: A Multi-Omics Resource for Target Exploration and Cross-Dataset Validation in Gastrointestinal Stromal Tumors.",
-        "Gastrointestinal stromal tumors (GISTs) are the most common mesenchymal neoplasms of the gastrointestinal tract, yet GIST-specific omics evidence remains scattered across small cohorts and is not represented as…",
-        "Here, we present dbGIST (https://www.dbgist.com), a dedicated GIST-focused multi-om."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "FSTL5 couples Activin signaling to a photoreceptor developmental program in Group 3 medulloblastoma",
-      "authors": "Lo Re, V., Claude, C., Marsaud, V., Yu, H., Talbot, J., Lassale, T., Figeac, L., Basili, I., Cancila, G., Champelovier, D., Benchetrit, A., Lasgi, C., Souphron, J., Varlet, P., Beccaria, K., Dufour, C., Affaticati, P., Torrejon, J., Ayrault, O., Bonneau, B.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-17",
-      "url": "https://doi.org/10.64898/2026.12.16.770504",
-      "doi": "10.64898/2026.12.16.770504",
-      "abstract": "Group 3 medulloblastomas (G3 MB) frequently harbor aberrant expression of photoreceptor developmental program driven by the retina-specific transcription factors NRL and CRX, which also promote tumor progression. However, the mechanisms sustaining this cell-state commitment remain poorly understood. Here, surfaceomefocused proteomic analysis of a large cohort of medulloblastomas identified the sec",
-      "source": "preprint",
-      "topic": "focus",
-      "summary_bullets": [
-        "Focus: FSTL5 couples Activin signaling to a photoreceptor developmental program in Group 3 medulloblastoma.",
-        "Group 3 medulloblastomas (G3 MB) frequently harbor aberrant expression of photoreceptor developmental program driven by the retina-specific transcription factors NRL and CRX, which also promote tumor progression.",
-        "However, the mechanisms sustaining this cell-state commitment remain poorly understood."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Unlocking drug resistance in epilepsy. ",
+      "title": "Unlocking drug resistance in epilepsy",
       "authors": "Henshall DC.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -943,7 +1121,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "mRNAs undergo 5' nucleotide additions in response to UTP fluctuations. ",
+      "title": "mRNAs undergo 5' nucleotide additions in response to UTP fluctuations",
       "authors": "Liu JF, Nicholson LS, Chen X, Cheng H, Harold E, Li W, Wang X, Murakami S, Chen Q, Kharas MG, Xu Y, Jaffrey SR.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -963,7 +1141,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites. ",
+      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
       "authors": "Li Y, Nie C, Zheng D, Yan N, Wang X, Ma C, Liu X, Hao L, Guo P, Liu Z.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -983,7 +1161,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Phase locking nuclear spins in silicon with spin-orbit coupling. ",
+      "title": "Phase locking nuclear spins in silicon with spin-orbit coupling",
       "authors": "Walelign HY, Sahu MR, Nichol JM.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -1003,13 +1181,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders. ",
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
       "authors": "Ma J, Aagaard A, Bechsgaard J, Ebert A, Porsborg PS, Kovacic I, Mak S, Nesme J, Gilbert MTP, Andersen P, Villesen P, Bilde T, Schierup MH.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.aeb4028",
       "doi": "10.1126/science.aeb4028",
-      "abstract": "Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. We investigated this question in the spider genus Stegodyphus, in which sociality evolved independently three times within the past million years and is associated with reduced effective population sizes (Ne). Each transition to sociality was associated with an approximate 50% reduction in the de",
+      "abstract": "Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. We investigated this question in the spider genus <i>Stegodyphus</i>, in which sociality evolved independently three times within the past million years and is associated with reduced effective population sizes (<i>N</i><sub>e</sub>). Each transition to sociality was associated with an approximat",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -1023,7 +1201,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "High-specific-power lead-free nonlinear pyroelectric generator. ",
+      "title": "High-specific-power lead-free nonlinear pyroelectric generator",
       "authors": "Khalil M, Taxil G, Gerard M, Bousri N, Ni F, Hirose S, Nouchokgwe Y, Defay E.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -1043,7 +1221,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Abrupt 'spikes' in human aging may be illusory. ",
+      "title": "Abrupt 'spikes' in human aging may be illusory",
       "authors": "Reardon S.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -1063,13 +1241,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "A stalled 100,000-year-old human expansion wave out of Africa. ",
+      "title": "A stalled 100,000-year-old human expansion wave out of Africa",
       "authors": "Rose JI, Garba R, Arnold LJ, Usyk VI, Chlachula D, Adameková K, Samawi O, Dellmour RW, Al Mahrooqi A, Al Mahri A, Kameník J, Bicho N, Černý V, Khaleel O, Beshkani A, Meredith-Williams M, Cooper A, Marks AE.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.aeg9511",
       "doi": "10.1126/science.aeg9511",
-      "abstract": "Homo sapiens dispersed out of Africa repeatedly before 80,000 years ago, but as far as we know, these dispersals left no detectable genetic ancestry in living non-Africans. Why they failed is unclear. We present luminescence ages from southern Oman for Nubian Levallois, a stone tool tradition that spread from the Nile Valley (approximately 150,000 years ago) to southern Arabia and the Levant (appr",
+      "abstract": "<i>Homo sapiens</i> dispersed out of Africa repeatedly before 80,000 years ago, but as far as we know, these dispersals left no detectable genetic ancestry in living non-Africans. Why they failed is unclear. We present luminescence ages from southern Oman for Nubian Levallois, a stone tool tradition that spread from the Nile Valley (approximately 150,000 years ago) to southern Arabia and the Levan",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -1083,7 +1261,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "A division of labor in immune tolerance to food. ",
+      "title": "A division of labor in immune tolerance to food",
       "authors": "Kedmi R.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -1103,13 +1281,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Supramolecular plastics from carbon dioxide. ",
+      "title": "Supramolecular plastics from carbon dioxide",
       "authors": "Hong Y, Feng Y, Chen Z, Morishita K, Zhang Y, Kuwayama M, Aida T.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.aeg3072",
       "doi": "10.1126/science.aeg3072",
-      "abstract": "Converting carbon dioxide (CO2) from the air into recyclable plastics offers a promising yet underexplored route toward sustainable and climate-friendly feedstocks. Here, we report supramolecular plastics (SPs⊃CO2) using CO2 as a monomer, where a mixture of multitopic amines and guanidines can not only stably capture pure CO2 but also dilute CO2 from the air, affording a salt-bridged guanidinium c",
+      "abstract": "Converting carbon dioxide (CO<sub>2</sub>) from the air into recyclable plastics offers a promising yet underexplored route toward sustainable and climate-friendly feedstocks. Here, we report supramolecular plastics (SPs⊃CO<sub>2</sub>) using CO<sub>2</sub> as a monomer, where a mixture of multitopic amines and guanidines can not only stably capture pure CO<sub>2</sub> but also dilute CO<sub>2</su",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -1123,13 +1301,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Polyamine dysregulation causes resistance to sodium channel-targeting antiseizure medications. ",
+      "title": "Polyamine dysregulation causes resistance to sodium channel-targeting antiseizure medications",
       "authors": "Araki K, Habibey R, Piergentili A, Albani S, Schneider M, Opitz T, Zsurka G, Adenauer L, Erlinghagen B, West PJ, Galvis-Montes DS, Henning L, Schneider M, Tsortouktzidis D, Isbrandt D, Becker AJ, Wilcox K, Pitsch J, Müller CE, Busskamp V, Rossetti G, Beck H.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.aef6278",
       "doi": "10.1126/science.aef6278",
-      "abstract": "Epilepsy affects >65 million people worldwide, and seizures remain uncontrolled by medication in about 30% of patients. In this study, we identified altered polyamine metabolism as a mechanism underlying resistance to widely used antiseizure drugs targeting sodium (Na+) channels. Reduced expression of spermine synthase (SMS) caused accumulation of the metabolite N1-acetylspermidine, which interfer",
+      "abstract": "Epilepsy affects >65 million people worldwide, and seizures remain uncontrolled by medication in about 30% of patients. In this study, we identified altered polyamine metabolism as a mechanism underlying resistance to widely used antiseizure drugs targeting sodium (Na<sup>+</sup>) channels. Reduced expression of spermine synthase (SMS) caused accumulation of the metabolite <i>N</i>1-acetylspermidi",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -1143,7 +1321,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures. ",
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
       "authors": "Zhang L, Pierce AT, Wang X, Reinhardt S, Watanabe K, Taniguchi T, Mak KF, Shan J, Chowdhury D, Fatemi V.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -1163,7 +1341,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "In Other Journals. ",
+      "title": "In Other Journals",
       "authors": "Sirois C, Ross SH, Funk MA, Vignieri S, Yeston JS, Hessler A, Jin S.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
@@ -1183,13 +1361,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "In Science Journals. ",
+      "title": "In Science Journals",
       "authors": "Reusch TBH, Jiang D, Stajic J, Huang J, Vignieri S, Fogg CN, Funk MA, Maroso M, Ross SH, Kelly PN, Simonti C, Osborne IS, Yeston JS, Szuromi P, Foley J.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.aep0512",
       "doi": "10.1126/science.aep0512",
-      "abstract": "Highlights from the Science family of journals.",
+      "abstract": "Highlights from the <i>Science</i> family of journals.",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -1203,13 +1381,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane. ",
+      "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
       "authors": "Li L, Yuan Q, Li J, Huang Y, Sun Y, Huang H, Gao W, Zhong J, Fu L, Zhou Z, Zhao Q, Wang W, Zhang J, Colinet G, Wegener G, Lu Y, Cheng L.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.adz3871",
       "doi": "10.1126/science.adz3871",
-      "abstract": "Methanogenic degradation of crude oil is a common process in subsurface reservoirs, accumulating large volumes of methane and carbon dioxide (CO2) as a secondary microbial gas, which is typically characterized by strongly 13C-depleted methane. However, in situ observations also reveal the anomalously 13C-enriched methane of microbial origin, but its mechanism of formation remains unclear. We cultu",
+      "abstract": "Methanogenic degradation of crude oil is a common process in subsurface reservoirs, accumulating large volumes of methane and carbon dioxide (CO<sub>2</sub>) as a secondary microbial gas, which is typically characterized by strongly <sup>13</sup>C-depleted methane. However, in situ observations also reveal the anomalously <sup>13</sup>C-enriched methane of microbial origin, but its mechanism of fo",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -1223,13 +1401,13 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling. ",
+      "title": "Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling",
       "authors": "Wei T, Liu Y, Ren W, Liang Z, Wang Z, Wang J.",
       "journal": "Science (New York, N.Y.)",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1126/science.adx9157",
       "doi": "10.1126/science.adx9157",
-      "abstract": "In iron-based superconductors, the phase-sensitive experiments traditionally used to determine the pairing symmetry in high-temperature (high-Tc) superconductors have faced setbacks because of the complexity of pairing symmetry in multiband systems. Using scanning Josephson tunneling microscopy (SJTM), we observe half-unit-cell periodic Josephson tunneling modulations in monolayer high-Tc Fe(Te,Se",
+      "abstract": "In iron-based superconductors, the phase-sensitive experiments traditionally used to determine the pairing symmetry in high-temperature (high-<i>T</i><sub>c</sub>) superconductors have faced setbacks because of the complexity of pairing symmetry in multiband systems. Using scanning Josephson tunneling microscopy (SJTM), we observe half-unit-cell periodic Josephson tunneling modulations in monolaye",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "science",
@@ -1243,7 +1421,7 @@
       "summary_kind": "abstract"
     },
     {
-      "title": "Anthropic releases hundreds of AI biology 'conjectures' - and offers $100 million for testing them. ",
+      "title": "Anthropic releases hundreds of AI biology 'conjectures' - and offers $100 million for testing them",
       "authors": "Dolgin E.",
       "journal": "Nature",
       "date": "2026-12-17",
@@ -1261,7 +1439,7 @@
       "summary_kind": "headline"
     },
     {
-      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins. ",
+      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
       "authors": "Dance A.",
       "journal": "Nature",
       "date": "2026-12-17",
@@ -1279,7 +1457,7 @@
       "summary_kind": "headline"
     },
     {
-      "title": "AI flags hundreds of papers with data seemingly created by random number generators. ",
+      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
       "authors": "Naddaf M, Garisto D.",
       "journal": "Nature",
       "date": "2026-12-17",
@@ -1297,7 +1475,7 @@
       "summary_kind": "headline"
     },
     {
-      "title": "Gene-editing animal study retracted following death of child. ",
+      "title": "Gene-editing animal study retracted following death of child",
       "authors": "Fieldhouse R.",
       "journal": "Nature",
       "date": "2026-12-17",
@@ -1315,7 +1493,7 @@
       "summary_kind": "headline"
     },
     {
-      "title": "Peptide cuts weight and appetite - without side effects of GLP-1 drugs. ",
+      "title": "Peptide cuts weight and appetite - without side effects of GLP-1 drugs",
       "authors": "",
       "journal": "Nature",
       "date": "2026-12-17",
@@ -1333,13 +1511,13 @@
       "summary_kind": "headline"
     },
     {
-      "title": "Descriptor-guided coordination engineering for perovskite-CIGS tandems. ",
+      "title": "Descriptor-guided coordination engineering for perovskite-CIGS tandems",
       "authors": "Zhang Z, Sun P, Li J, Shang H, Lian C, Li T, Su Z, Pei F, Lin S, Han Q, Wang Z, Su K, Wei J, Chen QH, Zhou Y, Lin D, Zhuang X, Song T, Liu G, Chai C, Brabec CJ, Zhou H, Jiang Y, Chen Q.",
       "journal": "Nature",
       "date": "2026-12-17",
       "url": "https://doi.org/10.1038/s41586-026-11536-x",
       "doi": "10.1038/s41586-026-11536-x",
-      "abstract": "Tandem solar cells combine absorbers that capture different wavelengths of sunlight, allowing more of the solar energy to be converted into electricity. Flexible perovskite/Cu(In,Ga)Se2 (CIGS) tandems offer transformative potential for high-efficiency, lightweight photovoltaics. However, a 20-fold greater surface roughness and multi-level heterogeneity on CIGS substrates lead to uncontrollable cry",
+      "abstract": "Tandem solar cells combine absorbers that capture different wavelengths of sunlight, allowing more of the solar energy to be converted into electricity. Flexible perovskite/Cu(In,Ga)Se<sub>2</sub> (CIGS) tandems offer transformative potential for high-efficiency, lightweight photovoltaics. However, a 20-fold greater surface roughness and multi-level heterogeneity on CIGS substrates lead to uncontr",
       "citation_count": 0,
       "source": "journal",
       "journal_family": "nature",
@@ -1534,6 +1712,26 @@
         "Focus: Ecological determinants of disease and immunity in myelodysplastic syndromes.",
         "Myelodysplastic syndromes (MDS) are clonal haematopoietic malignancies characterized by ineffective haematopoiesis, dysplastic morphology and risk of progression to acute myeloid leukaemia1.",
         "Genomic alterations intrinsic to malignant MDS disease-initiating cells have been well characterized2."
+      ],
+      "summary_kind": "abstract"
+    },
+    {
+      "title": "Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking",
+      "authors": "Dar S, Tesoro-Moreno R, Palaia I, Gopalan AB, Foster SK, Sun ZG, Strauss L, Sprenger RR, Naffati O, Ugarte-Uribe B, Yu Q, Belmonte JM, Carréno S, Murrell M, Ejsing CS, Šarić A, Leptin M, Diz-Muñoz A.",
+      "journal": "Cell",
+      "date": "2026-12-16",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.030",
+      "doi": "10.1016/j.cell.2026.11.030",
+      "abstract": "To migrate, divide, and change shape, cells must regulate the mechanics of their periphery. The cell surface is a complex structure that consists of a contractile cortical actin network tethered to the plasma membrane by specialized membrane-to-cortex attachment (MCA) proteins. This active and constantly fluctuating system maintains a delicate mechanochemical state that permits shape change when n",
+      "citation_count": 0,
+      "source": "journal",
+      "journal_family": "cell",
+      "topic": "life-science",
+      "flagship": true,
+      "summary_bullets": [
+        "Focus: Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking.",
+        "To migrate, divide, and change shape, cells must regulate the mechanics of their periphery.",
+        "The cell surface is a complex structure that consists of a contractile cortical actin network tethered to the plasma membrane by specialized membrane-to-cortex attachment (MCA) proteins."
       ],
       "summary_kind": "abstract"
     },
@@ -2066,91 +2264,6 @@
       "summary_kind": "headline"
     },
     {
-      "title": "External state programs shape the structure and trajectory of metastatic melanoma",
-      "authors": "Weir, J. A., Wong, C. W., Alakwe, D., Bai, Y., Barreto Corona, G., Gong, Q., Wu, J., Kabanovsky, D. A., Liu, B., Krebs, Y., Sun, D., Laffy, J., Michaud, W. A., Lawless, A. R., Sharova, T., Sullivan, R. J., Cohen, S., Boland, G. M., Lander, E. S., Sade-Feldman, M., Hacohen, N., Chen, F.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-15",
-      "url": "https://doi.org/10.64898/2026.12.09.772114",
-      "doi": "10.64898/2026.12.09.772114",
-      "abstract": "Cellular function in tumors is governed not only by cell-intrinsic molecular programs, but by the collective signaling environments of surrounding niches. Using Slide-tags single-nucleus spatial transcriptomics in human metastatic melanoma, we identified six recurrent hubs and 19 external state programs (ESPs) of spatially coordinated ligand expression. We also generated a response signature dicti",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: External state programs shape the structure and trajectory of metastatic melanoma.",
-        "Cellular function in tumors is governed not only by cell-intrinsic molecular programs, but by the collective signaling environments of surrounding niches.",
-        "Using Slide-tags single-nucleus spatial transcriptomics in human metastatic melanoma, we identified six recurrent hubs and 19 external state programs (ESPs) of spatially coordinated ligand expression."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "netPCF: Geometry-Aware Pair Correlation Functions for Spatial Biology",
-      "authors": "Moore, J. W., Bull, J. A., Byrne, H. M.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-15",
-      "url": "https://doi.org/10.64898/2026.07.02.736020",
-      "doi": "10.64898/2026.07.02.736020",
-      "abstract": "Spatial organisation across multiple length scales is a defining feature of biological systems, shaping cellular interactions, tissue function, disease progression and therapeutic response. The pair correlation function (PCF) is widely used to quantify such scale-dependent spatial organisation. However, its standard Euclidean formulation is poorly suited to irregular, curved or otherwise constrain",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: netPCF: Geometry-Aware Pair Correlation Functions for Spatial Biology.",
-        "Spatial organisation across multiple length scales is a defining feature of biological systems, shaping cellular interactions, tissue function, disease progression and therapeutic response.",
-        "The pair correlation function (PCF) is widely used to quantify such scale-dependent spatial organisation."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "ScaleST: Predicting Spatial Gene Expression at and Beyond Spot Resolution from Histology",
-      "authors": "He, X., Li, S., Qiu, Y., Zhu, Z.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-15",
-      "url": "https://doi.org/10.64898/2026.12.13.773541",
-      "doi": "10.64898/2026.12.13.773541",
-      "abstract": "Spatial transcriptomics offers a molecular view of tissue heterogeneity, but its cost and spatial sampling constrain widespread use. Predicting gene expression directly from routine histology offers a promising alternative, yet producing accurate spot-level estimates and finer-resolution maps remains challenging when only spot-level measurements are available for training. Here, we present ScaleST",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: ScaleST: Predicting Spatial Gene Expression at and Beyond Spot Resolution from Histology.",
-        "Spatial transcriptomics offers a molecular view of tissue heterogeneity, but its cost and spatial sampling constrain widespread use.",
-        "Predicting gene expression directly from routine histology offers a promising alternative, yet producing accurate spot-level estimates and finer-resolution maps remains challenging when only spot-level measurements are available for…"
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME",
-      "authors": "Wu, X., Wang, X., Wang, J., Wan, S.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-15",
-      "url": "https://doi.org/10.64898/2026.05.20.726698",
-      "doi": "10.64898/2026.05.20.726698",
-      "abstract": "Atlas-scale single-cell RNA sequencing (scRNA-seq) and spatial transcriptomics (ST) now span millions of cells technologies, but their value depends on integration that jointly corrects heterogeneous, often nested batch effects, while preserving subtle biology. Existing methods typically emphasize either batch mixing or local structure, and most cannot natively use spatial coordinates. We introduc",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.",
-        "Atlas-scale single-cell RNA sequencing (scRNA-seq) and spatial transcriptomics (ST) now span millions of cells technologies, but their value depends on integration that jointly corrects heterogeneous, often nested batch…",
-        "Existing methods typically emphasize either batch mixing or local structure, and most cannot natively use spatial coordinates."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "SpatialBenchHighRes: Comparative cross-platform benchmarking of high-resolution spatial transcriptomics using matched mouse lymphoid tissue",
-      "authors": "Solano, A. N., Yip, R. K. H., Wang, C., Amann-Zalcenstein, D., Rajasekhar, P., Zaman, I., Motyer, A., Cmero, M., Xu, Y., Pan, Y., Anttila, C. J. A., Studniberg, S. I., Hickey, P. F., Wang, L., Sargeant, C. J., Ling, L., Chen, Y., Mishi, R. D., Ioannidis, L. J., Good-Jacobson, K. L., King, H. W., Rogers, K. L., Hansen, D. S., Bowden, R., Ritchie, M. E.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-15",
-      "url": "https://doi.org/10.64898/2026.04.29.721531",
-      "doi": "10.64898/2026.04.29.721531",
-      "abstract": "Spatial transcriptomics (ST) has rapidly expanded with the introduction of multiple high-resolution platforms, yet cross-platform benchmarking remains limited and largely focused on technical performance. Here we present SpatialBenchHighRes, a matched multi-platform resource comprising Visium HD, Xenium and MERSCOPE data with single-cell and single-nucleus references from a malaria-challenged wild",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: SpatialBenchHighRes: Comparative cross-platform benchmarking of high-resolution spatial transcriptomics using matched mouse lymphoid tissue.",
-        "Spatial transcriptomics (ST) has rapidly expanded with the introduction of multiple high-resolution platforms, yet cross-platform benchmarking remains limited and largely focused on technical performance.",
-        "Here we present SpatialBenchHighRes, a matched multi-platform resource comprising Visium HD, Xenium and MERSCOPE data with single-cell and single-nucleus references from a malaria-challenged wild."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
       "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
       "authors": "Yang K, Li WK, Geng YX, Zhang SQ, Wu SH, Cheng YB, Wang JW, Xu ZK, Wang WX, Zhang TY, Wang PY, Yuan YT, Fan J, Wu J, Xu RC, Zhang YF, Tao GJ, Li ZH, Lin CX, Li TS, Zhang XY, Li J, Zhang R, Yang WX, Wen JS, Yang ZY, Gong L, Zeng W, Du AL, Li JS, Li F, Cheng TL, Qiu Z.",
       "journal": "Nature",
@@ -2167,57 +2280,6 @@
         "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice."
       ],
       "summary_kind": "headline"
-    },
-    {
-      "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
-      "authors": "Lee, S., Han, S., Kim, K.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-14",
-      "url": "https://doi.org/10.64898/2026.12.10.773108",
-      "doi": "10.64898/2026.12.10.773108",
-      "abstract": "Spatial proteomics foundation models such as KRONOS learn from image patches and obtain single-cell embeddings only after training. We present CentiGraph, a self-supervised model in which cells are tokens and each training example is a cell-centred subgraph of a spatial 8-nearest-neighbour graph. Tokens combine per-sample standardised intensities over a shared 199-marker vocabulary with measuremen",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics.",
-        "Spatial proteomics foundation models such as KRONOS learn from image patches and obtain single-cell embeddings only after training.",
-        "We present CentiGraph, a self-supervised model in which cells are tokens and each training example is a cell-centred subgraph of a spatial 8-nearest-neighbour graph."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "IsoFuse: order-preserving isotonic recalibration of cell-cell communication scores in spatial transcriptomics",
-      "authors": "Li, H., Chen, Z.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-14",
-      "url": "https://doi.org/10.64898/2026.12.13.773661",
-      "doi": "10.64898/2026.12.13.773661",
-      "abstract": "Background: Spatial transcriptomics supports the analysis of candidate cell-cell communication in pancreatic ductal adenocarcinoma, but accurate cell-type proportions do not necessarily yield better interaction rankings. Score adjustments can also reverse sender-receiver priorities within a ligand-receptor pair. We developed IsoFuse to integrate composition estimation and communication scoring wit",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: IsoFuse: order-preserving isotonic recalibration of cell-cell communication scores in spatial transcriptomics.",
-        "Background: Spatial transcriptomics supports the analysis of candidate cell-cell communication in pancreatic ductal adenocarcinoma, but accurate cell-type proportions do not necessarily yield better interaction rankings.",
-        "Score adjustments can also reverse sender-receiver priorities within a ligand-receptor pair."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Agentic AI enables cell segmentation-free cell-type inference and cell-type-guided cell segmentation in spatial transcriptomics",
-      "authors": "Jeong, Y., Lee, H., Lee, D., Kim, H.-M., Kim, S.-H., Park, S., Bae, J., Cho, E. S., Choi, Y.-L., Kwon, O., Kim, J.-I., Lee, H., Park, J.",
-      "journal": "bioRxiv (preprint)",
-      "date": "2026-12-14",
-      "url": "https://doi.org/10.64898/2026.11.05.764509",
-      "doi": "10.64898/2026.11.05.764509",
-      "abstract": "Cell-type identification in spatial transcriptomics often relies on cell segmentation, which can introduce inaccuracies in cell boundaries and transcript assignment. Segmentation-free or cell-free methods have been developed to completely avoid cell segmentation, but inaccurate cell typing hinders accurate downstream analysis. Here, we introduce SSAF-T, a segmentation-free agentic framework that i",
-      "source": "preprint",
-      "topic": "spatial",
-      "summary_bullets": [
-        "Focus: Agentic AI enables cell segmentation-free cell-type inference and cell-type-guided cell segmentation in spatial transcriptomics.",
-        "Cell-type identification in spatial transcriptomics often relies on cell segmentation, which can introduce inaccuracies in cell boundaries and transcript assignment.",
-        "Segmentation-free or cell-free methods have been developed to completely avoid cell segmentation, but inaccurate cell typing hinders accurate downstream analysis."
-      ],
-      "summary_kind": "abstract"
     },
     {
       "title": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction",
@@ -2888,64 +2950,6 @@
         "New AlphaFold model maps hidden chemical signals in cells."
       ],
       "summary_kind": "headline"
-    },
-    {
-      "title": "This 'immortal' jellyfish can escape death - now biologists know how",
-      "authors": "Conroy G.",
-      "journal": "Nature",
-      "date": "2026-12-10",
-      "url": "https://doi.org/10.1038/d41586-026-04041-8",
-      "doi": "10.1038/d41586-026-04041-8",
-      "abstract": "",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "nature",
-      "topic": "life-science",
-      "flagship": true,
-      "summary_bullets": [
-        "This 'immortal' jellyfish can escape death - now biologists know how."
-      ],
-      "summary_kind": "headline"
-    },
-    {
-      "title": "Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity",
-      "authors": "Jiang A, Kim SY, Shinkre R, Bersuker K, Fetterman R, Thorup JR, Damon A, Nguyen K, Bi K, Xie H, Huang HT, Zhao X, Tsao HW, Huang AY, Tarantino G, Perera JJ, Chinai J, Chuong CL, Cheruiyot C, Fu C, Shirley CA, Harding FA, Firestone A, Liu D, Root DE, Doench JG, Sellers WR, Udeshi ND, Carr SA, Stokoe D, Yates KB, Manguso RT.",
-      "journal": "Nature",
-      "date": "2026-12-09",
-      "url": "https://doi.org/10.1038/s41586-026-11404-8",
-      "doi": "10.1038/s41586-026-11404-8",
-      "abstract": "CRISPR screens offer a robust, unbiased method to identify new therapeutic targets in tumour immunity. However, genetic redundancy among paralogous genes frequently masks key regulatory pathways, as loss of a single gene is often insufficient to generate a phenotype<sup>1,2</sup>. Here we systematically interrogated paralogue redundancy in cancer immune evasion using large-scale in vivo multiplexe",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "nature",
-      "topic": "synthetic",
-      "flagship": true,
-      "summary_bullets": [
-        "Focus: Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity.",
-        "CRISPR screens offer a robust, unbiased method to identify new therapeutic targets in tumour immunity.",
-        "However, genetic redundancy among paralogous genes frequently masks key regulatory pathways, as loss of a single gene is often insufficient to generate a phenotype 1,2."
-      ],
-      "summary_kind": "abstract"
-    },
-    {
-      "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
-      "authors": "Zhu J, Luo Z, Xu J, Tong Y, Zhang Z, Li Y, Yuan J, Chen Y, Patwari K, Han Z, Hu Z, Zeng Y, Fitzgerald E, Yamagata HM, He Z, Hymms B, Zhao H, Chalom O, Wang J, Ang MJY, Kim D, Fan W, Alameh MG, Melamed JR, Weissman D, Mitchell MJ.",
-      "journal": "Nature",
-      "date": "2026-12-09",
-      "url": "https://doi.org/10.1038/s41586-026-11131-0",
-      "doi": "10.1038/s41586-026-11131-0",
-      "abstract": "Messenger RNA-lipid nanoparticle (mRNA-LNP) vaccines elicit humoral and cellular immunity across infectious disease and cancer<sup>1-3</sup>, but ageing can compromise antibody and T cell responses to mRNA vaccination<sup>4-7</sup>. Here we show that small extracellular vesicles isolated from lipopolysaccharide-activated macrophages of young donors (YoungEV) enhance mRNA-LNP vaccination by transie",
-      "citation_count": 0,
-      "source": "journal",
-      "journal_family": "nature",
-      "topic": "focus",
-      "flagship": true,
-      "summary_bullets": [
-        "Focus: Young donor extracellular vesicles enhance mRNA vaccination in aged mice.",
-        "Messenger RNA-lipid nanoparticle (mRNA-LNP) vaccines elicit humoral and cellular immunity across infectious disease and cancer 1-3 , but ageing can compromise antibody and T cell responses to mRNA…",
-        "Here we show that small extracellular vesicles isolated from lipopolysaccharide-activated macrophages of young donors (YoungEV) enhance mRNA-LNP vaccination by transie."
-      ],
-      "summary_kind": "abstract"
     }
   ]
 }
