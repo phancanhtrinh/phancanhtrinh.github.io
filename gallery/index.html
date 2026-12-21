@@ -18,15 +18,10 @@ permalink: /gallery/
 
   <div class="photo-grid">
     {% for photo in site.data.gallery %}
-      {% assign local_image = site.static_files | where: "path", photo.file | first %}
-      {% if local_image %}
-        {% assign image_url = photo.file | relative_url %}
-      {% else %}
-        {% assign image_url = photo.source %}
-      {% endif %}
+      {% assign image_url = photo.file | relative_url %}
       <figure class="photo-tile">
         <a href="{{ photo.flickr_url | escape }}" class="photo-open" data-image="{{ image_url | escape }}" data-flickr="{{ photo.flickr_url | escape }}" data-photo-index="{{ forloop.index }}">
-          <img src="{{ image_url | escape }}" alt="Photograph {{ forloop.index }} from Trinh Phan-Canh's photo archive" loading="lazy" decoding="async">
+          <img src="{{ image_url | escape }}" alt="Photograph {{ forloop.index }} from Trinh Phan-Canh's photo archive" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
           <span class="photo-unavailable" hidden>View photograph on Flickr &rarr;</span>
         </a>
       </figure>

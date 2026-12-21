@@ -1,43 +1,71 @@
-name: Import and validate photography gallery
+name: Validate photography gallery
 on:
   push:
     branches: [gallery-photography]
     paths:
       - ".github/workflows/gallery-import.yml"
       - "_data/gallery.json"
-      - "scripts/import_gallery.py"
-  workflow_dispatch: {}
+      - "gallery/**"
+      - "css/gallery.css"
+      - "js/gallery.js"
+      - "_layouts/default.html"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  import:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Checkout gallery branch
+      - name: Checkout
         uses: actions/checkout@v4
+      - name: Verify the 22 local gallery photos
+        run: python3 scripts/import_gallery.py --check
+      - name: Check gallery JavaScript
+        run: node --check js/gallery.js
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
         with:
-          ref: gallery-photography
-          fetch-depth: 1
-          sparse-checkout: |
-            _data/gallery.json
-            scripts/import_gallery.py
-            images/gallery
-          sparse-checkout-cone-mode: false
-
-      - name: Download public gallery photos
+          ruby-version: "3.3.12"
+          bundler-cache: true
+      - name: Build with Jekyll
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - name: Verify generated gallery and links
         run: |
-          python3 scripts/import_gallery.py --replace
-          python3 scripts/import_gallery.py --check
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from html.parser import HTMLParser
 
-      - name: Commit gallery image assets
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add images/gallery
-          if ! git diff --cached --quiet; then
-            git commit -m "Import public Flickr gallery photographs"
-            git push origin HEAD:gallery-photography
-          fi
+          root = Path("_site")
+          class GalleryParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.images = []
+                  self.links = []
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "img" and attrs.get("src", "").startswith("/images/gallery/"):
+                      self.images.append(attrs)
+                  if tag == "a":
+                      self.links.append(attrs.get("href"))
+
+          photos = json.loads(Path("_data/gallery.json").read_text())
+          assert len(photos) == 22 and len({p["file"] for p in photos}) == 22
+          parser = GalleryParser()
+          parser.feed((root / "gallery/index.html").read_text())
+          assert {x["src"] for x in parser.images} == {p["file"] for p in photos}
+          assert len(parser.images) == 22
+          assert all((root / x["src"].lstrip("/")).is_file() for x in parser.images)
+          assert all(int(x["width"]) > 0 and int(x["height"]) > 0 for x in parser.images)
+          assert "/gallery/" in parser.links
+          home = GalleryParser()
+          home.feed((root / "index.html").read_text())
+          assert "/gallery/" in home.links
+          assert (root / "css/gallery.css").is_file()
+          assert (root / "js/gallery.js").is_file()
+          print("Verified Jekyll build, all 22 gallery images, image dimensions, CSS, JavaScript, and homepage navigation.")
+          PY
