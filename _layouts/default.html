@@ -112,6 +112,12 @@
 						<li class="nav-link">
 						{% endif %}
 						<a class="mx-1" href="/cv/">cv</a></li>
+						{% if page.url == '/gallery/' %}
+						<li class="nav-link active">
+						{% else %}
+						<li class="nav-link">
+						{% endif %}
+						<a class="mx-1" href="/gallery/"{% if page.url == '/gallery/' %} aria-current="page"{% endif %}>gallery</a></li>
 						{% if page.url == '/contact/' %}
 						<li class="nav-link active">
 						{% else %}
@@ -135,3 +141,4 @@
 <script src="/js/link-targets.js"></script>
 </body>
 </html>
+

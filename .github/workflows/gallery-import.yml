@@ -1,0 +1,43 @@
+name: Import and validate photography gallery
+on:
+  push:
+    branches: [gallery-photography]
+    paths:
+      - ".github/workflows/gallery-import.yml"
+      - "_data/gallery.json"
+      - "scripts/import_gallery.py"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout gallery branch
+        uses: actions/checkout@v4
+        with:
+          ref: gallery-photography
+          fetch-depth: 1
+          sparse-checkout: |
+            _data/gallery.json
+            scripts/import_gallery.py
+            images/gallery
+          sparse-checkout-cone-mode: false
+
+      - name: Download public gallery photos
+        run: |
+          python3 scripts/import_gallery.py --replace
+          python3 scripts/import_gallery.py --check
+
+      - name: Commit gallery image assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/gallery
+          if ! git diff --cached --quiet; then
+            git commit -m "Import public Flickr gallery photographs"
+            git push origin HEAD:gallery-photography
+          fi
