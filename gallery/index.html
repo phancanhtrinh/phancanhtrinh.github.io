@@ -1,0 +1,47 @@
+---
+layout: default
+title: TrinhPHAN / gallery
+description: Photography from my younger years, collected from my Flickr archive.
+permalink: /gallery/
+---
+
+<link rel="stylesheet" href="{{ '/css/gallery.css' | relative_url }}">
+<section class="photo-gallery" aria-labelledby="gallery-heading">
+  <div class="nis-header">
+    <div class="nis-title-row">
+      <i class="fa fa-camera-retro fa-fw" aria-hidden="true"></i>
+      <h1 id="gallery-heading" class="nis-title gallery-title">Through My Lens</h1>
+    </div>
+    <p class="nis-tagline">Photography was one of my favorite hobbies when I was younger. This collection brings together photographs from those earlier years, preserving memories and a creative side of my personal journey.</p>
+    <p class="nis-meta">{{ site.data.gallery.size }} photographs &middot; <a href="https://www.flickr.com/photos/phancanhtrinh/">Original Flickr photostream</a></p>
+  </div>
+
+  <div class="photo-grid">
+    {% for photo in site.data.gallery %}
+      {% assign image_url = photo.file | relative_url %}
+      <figure class="photo-tile">
+        <a href="{{ photo.flickr_url | escape }}" class="photo-open" data-image="{{ image_url | escape }}" data-flickr="{{ photo.flickr_url | escape }}" data-photo-index="{{ forloop.index }}">
+          <img src="{{ image_url | escape }}" alt="Photograph {{ forloop.index }} from Trinh Phan-Canh's photo archive" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+          <span class="photo-unavailable" hidden>View photograph on Flickr &rarr;</span>
+        </a>
+      </figure>
+    {% endfor %}
+  </div>
+
+  <p class="gallery-credit">Photography by Trinh Phan-Canh.</p>
+</section>
+
+<dialog class="gallery-dialog" id="gallery-viewer" aria-label="Photograph viewer">
+  <div class="gallery-toolbar">
+    <span id="gallery-position" aria-live="polite"></span>
+    <a id="gallery-source" href="https://www.flickr.com/photos/phancanhtrinh/" target="_blank" rel="noopener noreferrer">View on Flickr ↗</a>
+    <button type="button" id="gallery-close" aria-label="Close photograph">×</button>
+  </div>
+  <div class="gallery-stage">
+    <button type="button" id="gallery-prev" aria-label="Previous photograph">‹</button>
+    <img id="gallery-image" alt="">
+    <button type="button" id="gallery-next" aria-label="Next photograph">›</button>
+  </div>
+  <p id="gallery-error" hidden>Image unavailable. Use “View on Flickr” to open the source photograph.</p>
+</dialog>
+<script src="{{ '/js/gallery.js' | relative_url }}" defer></script>
